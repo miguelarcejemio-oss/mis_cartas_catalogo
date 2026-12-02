@@ -1,6 +1,6 @@
 {
-  "version": 26,
-  "updated": "2026-11-21",
+  "version": 27,
+  "updated": "2026-12-02",
   "collections": [
     {
       "id": "panini-adrenalyn-laliga-2526",
@@ -517091,6 +517091,63 @@
         "scope": "Lista de números publicados por Bandai; no implica disponibilidad comercial local. Variantes pendientes de revisión.",
         "checked_at": "2026-11-21T19:18:25.839380+00:00",
         "source_fingerprint": "490355a21e2e"
+      }
+    },
+    {
+      "id": "konami-yugioh-tf05-6031bf308679",
+      "name": "Yu-Gi-Oh! — Yu-Gi-Oh! 5D's Tag Force 5 Promotional Cards",
+      "season": "2010",
+      "brand": "Konami",
+      "country": "Internacional",
+      "category": "TCG",
+      "cards": [
+        {
+          "id": "konami-yugioh-tf05-6031bf308679-19642774",
+          "n": "TF05-EN001",
+          "player": "Fleur Synchron",
+          "section": "Tuner Monster",
+          "tag": "Ultra Rare"
+        },
+        {
+          "id": "konami-yugioh-tf05-6031bf308679-45037489",
+          "n": "TF05-EN002",
+          "player": "Chevalier de Fleur",
+          "section": "Synchro Monster",
+          "tag": "Ultra Rare"
+        },
+        {
+          "id": "konami-yugioh-tf05-6031bf308679-72022087",
+          "n": "TF05-EN003",
+          "player": "Liberty at Last!",
+          "section": "Trap Card",
+          "tag": "Super Rare",
+          "parallels": [
+            {
+              "id": "2f0975f4b1a1",
+              "name": "Super Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "a0965f3985cd",
+              "name": "Ultra Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        }
+      ],
+      "source_url": "https://ygoprodeck.com/api-guide/",
+      "source": "YGOPRODeck, API pública. Nombres en inglés; una ficha por passcode en la expansión. Reimpresiones regionales agrupadas; código observado en la fuente.",
+      "expected_note": "Checklist por carta única de la edición según la API; rarezas opcionales, sin precios ni textos de reglas.",
+      "checklist_status": "source_count_matched",
+      "card_count": 3,
+      "checklistVersion": 1,
+      "checklistSourceUrl": "https://ygoprodeck.com/api-guide/",
+      "verification": {
+        "complete": false,
+        "individual_records_verified": true,
+        "scope": "Checklist por carta única de la edición según la API; rarezas opcionales, sin precios ni textos de reglas.",
+        "checked_at": "2026-12-02T02:29:42.694872+00:00",
+        "source_fingerprint": "f8ed353a1030"
       }
     }
   ],
