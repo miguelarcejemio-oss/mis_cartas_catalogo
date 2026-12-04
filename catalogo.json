@@ -1,6 +1,6 @@
 {
-  "version": 27,
-  "updated": "2026-12-02",
+  "version": 28,
+  "updated": "2026-12-04",
   "collections": [
     {
       "id": "panini-adrenalyn-laliga-2526",
@@ -517148,6 +517148,931 @@
         "scope": "Checklist por carta única de la edición según la API; rarezas opcionales, sin precios ni textos de reglas.",
         "checked_at": "2026-12-02T02:29:42.694872+00:00",
         "source_fingerprint": "f8ed353a1030"
+      }
+    },
+    {
+      "id": "konami-yugioh-glvi-370cc2a8f27b",
+      "name": "Yu-Gi-Oh! — Glorious Victors",
+      "season": "2026",
+      "brand": "Konami",
+      "country": "Internacional",
+      "category": "TCG",
+      "cards": [
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-899287",
+          "n": "GLVI-EN058",
+          "player": "Glife the Phantom Bird",
+          "section": "Effect Monster",
+          "tag": "Rare"
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-3129133",
+          "n": "GLVI-EN052",
+          "player": "Delta of Invitation",
+          "section": "Spell Card",
+          "tag": "Rare"
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-6387204",
+          "n": "GLVI-EN028",
+          "player": "Number C6: Chronomaly Chaos Atlandis",
+          "section": "XYZ Monster",
+          "tag": "Rare",
+          "parallels": [
+            {
+              "id": "291d2a97565f",
+              "name": "Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2f0975f4b1a1",
+              "name": "Super Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-7428507",
+          "n": "GLVI-EN036",
+          "player": "Trirealm Rift Gorging Gorge",
+          "section": "Effect Monster",
+          "tag": "Collector's Rare",
+          "parallels": [
+            {
+              "id": "a4b83d33c5bf",
+              "name": "Collector's Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2f0975f4b1a1",
+              "name": "Super Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-8540055",
+          "n": "GLVI-EN033",
+          "player": "Trirealm Rift Blizzards",
+          "section": "Effect Monster",
+          "tag": "Rare"
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-9362643",
+          "n": "GLVI-EN026",
+          "player": "The Bright Lights of Raise Moon",
+          "section": "Trap Card",
+          "tag": "Rare",
+          "parallels": [
+            {
+              "id": "291d2a97565f",
+              "name": "Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2f0975f4b1a1",
+              "name": "Super Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-9484285",
+          "n": "GLVI-EN023",
+          "player": "Squeeze, the Full Moon of Raise Moon - JACKPOT!",
+          "section": "XYZ Monster",
+          "tag": "Collector's Rare",
+          "parallels": [
+            {
+              "id": "a4b83d33c5bf",
+              "name": "Collector's Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2f0975f4b1a1",
+              "name": "Super Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-9762295",
+          "n": "GLVI-EN008",
+          "player": "Return Journey to the Light \"Zenet\"",
+          "section": "Spell Card",
+          "tag": "Collector's Rare",
+          "parallels": [
+            {
+              "id": "a4b83d33c5bf",
+              "name": "Collector's Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "a0965f3985cd",
+              "name": "Ultra Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-10007434",
+          "n": "GLVI-EN002",
+          "player": "Zenet Revelator Amenhotep",
+          "section": "Effect Monster",
+          "tag": "Rare",
+          "parallels": [
+            {
+              "id": "291d2a97565f",
+              "name": "Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2f0975f4b1a1",
+              "name": "Super Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-10611873",
+          "n": "GLVI-EN020",
+          "player": "Kulshe, the Beacon of Raise Moon",
+          "section": "Effect Monster",
+          "tag": "Collector's Rare",
+          "parallels": [
+            {
+              "id": "a4b83d33c5bf",
+              "name": "Collector's Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "291d2a97565f",
+              "name": "Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2f0975f4b1a1",
+              "name": "Super Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-10884847",
+          "n": "GLVI-EN005",
+          "player": "Zenet-Mose Nekhbet",
+          "section": "Ritual Effect Monster",
+          "tag": "Collector's Rare",
+          "parallels": [
+            {
+              "id": "a4b83d33c5bf",
+              "name": "Collector's Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2f0975f4b1a1",
+              "name": "Super Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-11333460",
+          "n": "GLVI-EN017",
+          "player": "Carol, the Elegance of Raise Moon",
+          "section": "Effect Monster",
+          "tag": "Starlight Rare",
+          "parallels": [
+            {
+              "id": "2c42a5e6aa37",
+              "name": "Starlight Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "a0965f3985cd",
+              "name": "Ultra Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-11901678",
+          "n": "GLVI-EN013",
+          "player": "Black Skull Dragon",
+          "section": "Fusion Monster",
+          "tag": "Rare"
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-12555008",
+          "n": "GLVI-EN010",
+          "player": "Zenet Cataract",
+          "section": "Trap Card",
+          "tag": "Rare",
+          "parallels": [
+            {
+              "id": "291d2a97565f",
+              "name": "Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2f0975f4b1a1",
+              "name": "Super Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-16037007",
+          "n": "GLVI-EN056",
+          "player": "Number 74: Master of Blades",
+          "section": "XYZ Monster",
+          "tag": "Rare",
+          "parallels": [
+            {
+              "id": "291d2a97565f",
+              "name": "Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2f0975f4b1a1",
+              "name": "Super Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-22110647",
+          "n": "GLVI-EN055",
+          "player": "Mecha Phantom Beast Dracossack",
+          "section": "XYZ Monster",
+          "tag": "Rare"
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-33700664",
+          "n": "GLVI-EN039",
+          "player": "Trirealm Rift Vilvortex",
+          "section": "Spell Card",
+          "tag": "Collector's Rare",
+          "parallels": [
+            {
+              "id": "a4b83d33c5bf",
+              "name": "Collector's Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2f0975f4b1a1",
+              "name": "Super Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-33822112",
+          "n": "GLVI-EN037",
+          "player": "Trirealm Rift Savage Storms",
+          "section": "Effect Monster",
+          "tag": "Collector's Rare",
+          "parallels": [
+            {
+              "id": "a4b83d33c5bf",
+              "name": "Collector's Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "a0965f3985cd",
+              "name": "Ultra Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-34645790",
+          "n": "GLVI-EN034",
+          "player": "Trirealm Rift Blaze",
+          "section": "Effect Monster",
+          "tag": "Rare",
+          "parallels": [
+            {
+              "id": "291d2a97565f",
+              "name": "Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2f0975f4b1a1",
+              "name": "Super Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-35261759",
+          "n": "GLVI-EN044",
+          "player": "Pot of Desires",
+          "section": "Spell Card",
+          "tag": "Rare"
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-35761342",
+          "n": "GLVI-EN031",
+          "player": "Trirealm Rift Hollows",
+          "section": "Effect Monster",
+          "tag": "Ultra Rare"
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-36584821",
+          "n": "GLVI-EN057",
+          "player": "Gren Maju Da Eiza",
+          "section": "Effect Monster",
+          "tag": "Rare",
+          "parallels": [
+            {
+              "id": "291d2a97565f",
+              "name": "Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2f0975f4b1a1",
+              "name": "Super Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-39111158",
+          "n": "GLVI-EN012",
+          "player": "Tri-Horned Dragon",
+          "section": "Normal Monster",
+          "tag": "Rare"
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-45151304",
+          "n": "GLVI-EN009",
+          "player": "Amduat Zenet",
+          "section": "Trap Card",
+          "tag": "Rare",
+          "parallels": [
+            {
+              "id": "291d2a97565f",
+              "name": "Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2f0975f4b1a1",
+              "name": "Super Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-45725480",
+          "n": "GLVI-EN030",
+          "player": "Sacred Sword of Seven Stars",
+          "section": "Spell Card",
+          "tag": "Rare"
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-46273941",
+          "n": "GLVI-EN006",
+          "player": "Pere-Zenet Em Heru",
+          "section": "Spell Card",
+          "tag": "Rare",
+          "parallels": [
+            {
+              "id": "291d2a97565f",
+              "name": "Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2f0975f4b1a1",
+              "name": "Super Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-46533533",
+          "n": "GLVI-EN048",
+          "player": "Dipity",
+          "section": "Normal Monster",
+          "tag": "Rare",
+          "parallels": [
+            {
+              "id": "291d2a97565f",
+              "name": "Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2f0975f4b1a1",
+              "name": "Super Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-46983930",
+          "n": "GLVI-EN024",
+          "player": "Stars of Raise Moon",
+          "section": "Spell Card",
+          "tag": "Starlight Rare",
+          "parallels": [
+            {
+              "id": "2c42a5e6aa37",
+              "name": "Starlight Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "a0965f3985cd",
+              "name": "Ultra Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-47095439",
+          "n": "GLVI-EN003",
+          "player": "Zenet-Nakhte Sphinx",
+          "section": "Ritual Effect Monster",
+          "tag": "Collector's Rare",
+          "parallels": [
+            {
+              "id": "a4b83d33c5bf",
+              "name": "Collector's Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "7132bffa65da",
+              "name": "Secret Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2c42a5e6aa37",
+              "name": "Starlight Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-47605577",
+          "n": "GLVI-EN021",
+          "player": "Squeeze, the New Moon of Raise Moon",
+          "section": "Effect Monster",
+          "tag": "Secret Rare",
+          "parallels": [
+            {
+              "id": "7132bffa65da",
+              "name": "Secret Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2c42a5e6aa37",
+              "name": "Starlight Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-47828069",
+          "n": "GLVI-EN018",
+          "player": "Lapi, the Wings of Raise Moon",
+          "section": "Effect Monster",
+          "tag": "Starlight Rare",
+          "parallels": [
+            {
+              "id": "2c42a5e6aa37",
+              "name": "Starlight Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "a0965f3985cd",
+              "name": "Ultra Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-48940617",
+          "n": "GLVI-EN011",
+          "player": "Zenet Thunder Fall",
+          "section": "Trap Card",
+          "tag": "Rare",
+          "parallels": [
+            {
+              "id": "291d2a97565f",
+              "name": "Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2f0975f4b1a1",
+              "name": "Super Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-52467217",
+          "n": "GLVI-EN050",
+          "player": "Gozuki",
+          "section": "Effect Monster",
+          "tag": "Rare",
+          "parallels": [
+            {
+              "id": "291d2a97565f",
+              "name": "Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2f0975f4b1a1",
+              "name": "Super Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-54752875",
+          "n": "GLVI-EN014",
+          "player": "Twin-Headed Thunder Dragon",
+          "section": "Fusion Monster",
+          "tag": "Rare"
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-60811211",
+          "n": "GLVI-EN038",
+          "player": "Trirealm Rift Darkness",
+          "section": "Effect Monster",
+          "tag": "Collector's Rare",
+          "parallels": [
+            {
+              "id": "a4b83d33c5bf",
+              "name": "Collector's Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2c42a5e6aa37",
+              "name": "Starlight Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "a0965f3985cd",
+              "name": "Ultra Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-61033809",
+          "n": "GLVI-EN035",
+          "player": "Trirealm Rift Havocs",
+          "section": "Effect Monster",
+          "tag": "Collector's Rare",
+          "parallels": [
+            {
+              "id": "a4b83d33c5bf",
+              "name": "Collector's Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2f0975f4b1a1",
+              "name": "Super Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-62514770",
+          "n": "GLVI-EN047",
+          "player": "Labradorite Dragon",
+          "section": "Normal Tuner Monster",
+          "tag": "Rare",
+          "parallels": [
+            {
+              "id": "291d2a97565f",
+              "name": "Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2f0975f4b1a1",
+              "name": "Super Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-63845230",
+          "n": "GLVI-EN043",
+          "player": "Eater of Millions",
+          "section": "Effect Monster",
+          "tag": "Rare"
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-65195679",
+          "n": "GLVI-EN041",
+          "player": "Trirealm Rift Verdict",
+          "section": "Trap Card",
+          "tag": "Rare",
+          "parallels": [
+            {
+              "id": "291d2a97565f",
+              "name": "Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2f0975f4b1a1",
+              "name": "Super Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-67723438",
+          "n": "GLVI-EN059",
+          "player": "Emergency Teleport",
+          "section": "Spell Card",
+          "tag": "Rare",
+          "parallels": [
+            {
+              "id": "291d2a97565f",
+              "name": "Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2f0975f4b1a1",
+              "name": "Super Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-70711847",
+          "n": "GLVI-EN053",
+          "player": "Danger! Nessie!",
+          "section": "Effect Monster",
+          "tag": "Rare"
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-71155456",
+          "n": "GLVI-EN032",
+          "player": "Trirealm Rift Heavens",
+          "section": "Effect Monster",
+          "tag": "Super Rare"
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-71197066",
+          "n": "GLVI-EN042",
+          "player": "Gizmek Orochi, the Serpentron Sky Slasher",
+          "section": "Effect Monster",
+          "tag": "Rare"
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-72278590",
+          "n": "GLVI-EN007",
+          "player": "Zenet Per Aarkh",
+          "section": "Spell Card",
+          "tag": "Starlight Rare",
+          "parallels": [
+            {
+              "id": "2c42a5e6aa37",
+              "name": "Starlight Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "a0965f3985cd",
+              "name": "Ultra Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-72283691",
+          "n": "GLVI-EN060",
+          "player": "Golden Castle of Stromberg",
+          "section": "Spell Card",
+          "tag": "Rare"
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-72978038",
+          "n": "GLVI-EN025",
+          "player": "Raise Moon - The City that Never Sleeps",
+          "section": "Spell Card",
+          "tag": "Collector's Rare",
+          "parallels": [
+            {
+              "id": "a4b83d33c5bf",
+              "name": "Collector's Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2f0975f4b1a1",
+              "name": "Super Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-73090586",
+          "n": "GLVI-EN022",
+          "player": "Cielo, the Night Sky of Raise Moon - No More Bets!",
+          "section": "XYZ Monster",
+          "tag": "Starlight Rare",
+          "parallels": [
+            {
+              "id": "2c42a5e6aa37",
+              "name": "Starlight Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "a0965f3985cd",
+              "name": "Ultra Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-73490148",
+          "n": "GLVI-EN004",
+          "player": "Tau-Zenet Adjat",
+          "section": "Ritual Effect Monster",
+          "tag": "Collector's Rare",
+          "parallels": [
+            {
+              "id": "a4b83d33c5bf",
+              "name": "Collector's Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2f0975f4b1a1",
+              "name": "Super Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-74212164",
+          "n": "GLVI-EN019",
+          "player": "Sharna, the Blade of Raise Moon",
+          "section": "Effect Monster",
+          "tag": "Collector's Rare",
+          "parallels": [
+            {
+              "id": "a4b83d33c5bf",
+              "name": "Collector's Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2f0975f4b1a1",
+              "name": "Super Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-75390004",
+          "n": "GLVI-EN046",
+          "player": "Megazowler",
+          "section": "Normal Monster",
+          "tag": "Rare",
+          "parallels": [
+            {
+              "id": "291d2a97565f",
+              "name": "Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2f0975f4b1a1",
+              "name": "Super Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-75934716",
+          "n": "GLVI-EN016",
+          "player": "Cielo, the Veil of Raise Moon",
+          "section": "Effect Monster",
+          "tag": "Collector's Rare",
+          "parallels": [
+            {
+              "id": "a4b83d33c5bf",
+              "name": "Collector's Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "7132bffa65da",
+              "name": "Secret Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2c42a5e6aa37",
+              "name": "Starlight Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-82308875",
+          "n": "GLVI-EN054",
+          "player": "Number 7: Lucky Straight",
+          "section": "XYZ Monster",
+          "tag": "Rare",
+          "parallels": [
+            {
+              "id": "291d2a97565f",
+              "name": "Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2f0975f4b1a1",
+              "name": "Super Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-84512726",
+          "n": "GLVI-EN001",
+          "player": "Zenet Revelator Nefertari",
+          "section": "Effect Monster",
+          "tag": "Collector's Rare",
+          "parallels": [
+            {
+              "id": "a4b83d33c5bf",
+              "name": "Collector's Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "2c42a5e6aa37",
+              "name": "Starlight Rare",
+              "type": "Rareza opcional"
+            },
+            {
+              "id": "a0965f3985cd",
+              "name": "Ultra Rare",
+              "type": "Rareza opcional"
+            }
+          ]
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-85852291",
+          "n": "GLVI-EN029",
+          "player": "Magical Mallet",
+          "section": "Spell Card",
+          "tag": "Rare"
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-89558743",
+          "n": "GLVI-EN045",
+          "player": "Small World",
+          "section": "Spell Card",
+          "tag": "Rare"
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-92015800",
+          "n": "GLVI-EN027",
+          "player": "Number 76: Harmonizer Gradielle",
+          "section": "XYZ Monster",
+          "tag": "Rare"
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-92826944",
+          "n": "GLVI-EN049",
+          "player": "Mezuki",
+          "section": "Effect Monster",
+          "tag": "Rare"
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-95784714",
+          "n": "GLVI-EN051",
+          "player": "Flying Mary, the Wandering Ghost Ship",
+          "section": "Link Monster",
+          "tag": "Rare"
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-96205925",
+          "n": "GLVI-EN040",
+          "player": "Trirealm Rift Delectation",
+          "section": "Spell Card",
+          "tag": "Super Rare"
+        },
+        {
+          "id": "konami-yugioh-glvi-370cc2a8f27b-96334243",
+          "n": "GLVI-EN015",
+          "player": "Sea Monster of Theseus",
+          "section": "Fusion Monster",
+          "tag": "Rare"
+        }
+      ],
+      "source_url": "https://ygoprodeck.com/api-guide/",
+      "source": "YGOPRODeck, API pública. Nombres en inglés; una ficha por passcode en la expansión. Reimpresiones regionales agrupadas; código observado en la fuente.",
+      "expected_note": "Checklist por carta única de la edición según la API; rarezas opcionales, sin precios ni textos de reglas.",
+      "checklist_status": "source_count_matched",
+      "card_count": 60,
+      "checklistVersion": 1,
+      "checklistSourceUrl": "https://ygoprodeck.com/api-guide/",
+      "verification": {
+        "complete": false,
+        "individual_records_verified": true,
+        "scope": "Checklist por carta única de la edición según la API; rarezas opcionales, sin precios ni textos de reglas.",
+        "checked_at": "2026-12-04T07:58:55.225149+00:00",
+        "source_fingerprint": "70f9d79ca292"
       }
     }
   ],
