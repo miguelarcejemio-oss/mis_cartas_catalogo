@@ -47,41 +47,80 @@ ENTRY_KEYS = ('id', 'name', 'season', 'brand', 'country', 'category', 'cover',
               'expected_note', 'status')
 
 
+def shard_problem(collection):
+    """Motivo por el que la app rechazaria la coleccion (o su shard), o None si es valida.
+
+    Replica validCatalogCollections() de app.js y las comprobaciones de
+    PublicCatalog.load() de public-catalog.js (APK 1.25, solo codigo extraido):
+    id y name texto no vacios, cards/pendingCards listas, id de carta texto no
+    vacio y unico entre cards+pendingCards, n definido, player texto.
+    """
+    cid = collection.get('id')
+    if not isinstance(cid, str) or not cid:
+        return 'id_invalido'
+    if not SHARD_ID.match(cid):
+        return 'id_con_caracteres_no_permitidos'
+    if not isinstance(collection.get('name'), str) or not collection['name'].strip():
+        return 'sin_name'
+    cards = collection.get('cards')
+    if not isinstance(cards, list) or not cards:
+        return 'sin_cartas'
+    pending = collection.get('pendingCards', [])
+    if not isinstance(pending, list):
+        return 'pendingCards_no_es_lista'
+    seen = set()
+    for label, rows in (('cards', cards), ('pendingCards', pending)):
+        for row in rows:
+            if not isinstance(row, dict):
+                return label + '_fila_no_objeto'
+            rid = row.get('id')
+            if not isinstance(rid, str) or not rid:
+                return 'id_de_carta_no_texto_en_' + label
+            if rid in seen:
+                return 'id_de_carta_duplicado_en_' + label
+            seen.add(rid)
+            if 'n' not in row:
+                return 'carta_sin_n_en_' + label
+            if not isinstance(row.get('player'), str):
+                return 'player_no_texto_en_' + label
+    return None
+
+
 def shard_for(collection):
     """Checklist con direccion por contenido para una coleccion nueva.
 
-    Devuelve (nombre_relativo, texto, entrada_de_indice) o None si no cumple el
-    contrato que valida la app (id seguro, cartas con id unico, player texto, n definido).
+    Devuelve (nombre_relativo, texto, entrada_de_indice) o None si
+    shard_problem() informa de un motivo de rechazo.
     """
-    cid = collection.get('id')
-    cards = collection.get('cards')
-    if not isinstance(cid, str) or not SHARD_ID.match(cid) or not isinstance(cards, list) or not cards:
+    if shard_problem(collection):
         return None
-    ids = [c.get('id') for c in cards]
-    if any(not i for i in ids) or len(set(ids)) != len(ids):
-        return None
-    if any(not isinstance(c.get('player'), str) or 'n' not in c for c in cards):
-        return None
+    cid, cards = collection['id'], collection['cards']
     full = {k: v for k, v in collection.items() if k not in ('public_checklist_file', 'public_checklist_sha256')}
     full['card_count'] = len(cards)
     text = json.dumps(full, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
     digest = hashlib.sha256(text.encode('utf-8')).hexdigest()
     name = f'checklists/{cid}-{digest[:16]}.json'
     entry = {k: collection[k] for k in ENTRY_KEYS if k in collection}
-    entry.update(card_count=len(cards), pending_count=0,
+    entry.update(card_count=len(cards), pending_count=len(collection.get('pendingCards') or []),
                  public_checklist_file=name, public_checklist_sha256=digest)
     return name, text, entry
 
 
 def new_collection_shards(catalog, seed):
-    """Colecciones del catalogo ausentes del indice semilla (las existentes no se tocan)."""
+    """Colecciones del catalogo ausentes del indice semilla (las existentes no se tocan).
+
+    Devuelve (shards, omitidas) con omitidas = [(id, motivo)].
+    """
     known = {c['id'] for c in seed['collections']}
     out, skipped = [], []
     for c in catalog.get('collections', []):
         if c.get('id') in known or not c.get('cards'):
             continue
-        shard = shard_for(c)
-        (out if shard else skipped).append(shard or c.get('id'))
+        reason = shard_problem(c)
+        if reason:
+            skipped.append((c.get('id'), reason))
+        else:
+            out.append(shard_for(c))
     return out, skipped
 
 
@@ -91,7 +130,9 @@ def build_app_index(root, destination, catalog):
         return  # Small build/test fixtures may not include the APK snapshot.
     seed = json.loads(path.read_text(encoding='utf-8'))
     result = app_index(catalog, seed)
-    shards, _skipped = new_collection_shards(catalog, seed)
+    shards, skipped = new_collection_shards(catalog, seed)
+    for cid, reason in skipped:
+        print(f'checklist_omitido {cid}: {reason}')
     if shards:
         (destination / 'checklists').mkdir(exist_ok=True)
     for name, text, entry in shards:

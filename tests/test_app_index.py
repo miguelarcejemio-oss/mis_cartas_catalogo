@@ -3,7 +3,10 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
-from scripts.build_app_index import app_index, build_app_index, WORLD_CUP
+from scripts.build_app_index import (app_index, build_app_index, new_collection_shards,
+                                     shard_problem, WORLD_CUP)
+
+DELETE = object()
 
 
 class AppIndexTests(unittest.TestCase):
@@ -93,6 +96,66 @@ class NewCollectionShardTests(unittest.TestCase):
                            ([{'id': 'a', 'n': 1, 'player': 'x'}], 'Bad ID!')):
             out, index = self.run_build(*self.make(cards, cid))
             self.assertNotIn(cid, [c['id'] for c in index['collections']], cid)
+
+    def problem(self, **changes):
+        catalog, seed = self.make()
+        coll = catalog['collections'][1]
+        for k, v in changes.items():
+            if v is DELETE:
+                coll.pop(k, None)
+            else:
+                coll[k] = v
+        return shard_problem(coll)
+
+    def test_missing_or_blank_name_is_omitted_and_reported(self):
+        # La app rechaza el indice completo si una entrada no tiene name (validCatalogCollections).
+        for value in (DELETE, '', '   ', None, 5):
+            self.assertEqual(self.problem(name=value), 'sin_name', repr(value))
+        catalog, seed = self.make()
+        del catalog['collections'][1]['name']
+        shards, skipped = new_collection_shards(catalog, seed)
+        self.assertEqual((shards, skipped), ([], [('new-set', 'sin_name')]))
+        out, index = self.run_build(catalog, seed)
+        self.assertEqual([c['id'] for c in index['collections']], ['old'])
+        self.assertFalse((out / 'checklists').exists())
+
+    def test_every_published_entry_has_a_valid_name(self):
+        _, index = self.run_build(*self.make())
+        self.assertTrue(all(isinstance(c.get('name'), str) and c['name'] for c in index['collections'][1:]))
+
+    def test_non_text_card_ids_are_omitted(self):
+        for bad in (1, None, '', ['a'], {'a': 1}, True):
+            cards = [{'id': 'ok', 'n': 1, 'player': 'x'}, {'id': bad, 'n': 2, 'player': 'y'}]
+            self.assertEqual(self.problem(cards=cards), 'id_de_carta_no_texto_en_cards', repr(bad))
+
+    def test_pending_cards_validated(self):
+        ok = {'id': 'p1', 'n': 3, 'player': 'z'}
+        self.assertIsNone(self.problem(pendingCards=[ok]))
+        self.assertEqual(self.problem(pendingCards='x'), 'pendingCards_no_es_lista')
+        self.assertEqual(self.problem(pendingCards=[5]), 'pendingCards_fila_no_objeto')
+        self.assertEqual(self.problem(pendingCards=[{'id': 7, 'n': 1, 'player': 'z'}]), 'id_de_carta_no_texto_en_pendingCards')
+        self.assertEqual(self.problem(pendingCards=[{'id': 'p1', 'n': 1}]), 'player_no_texto_en_pendingCards')
+        self.assertEqual(self.problem(pendingCards=[{'id': 'p1', 'player': 'z'}]), 'carta_sin_n_en_pendingCards')
+        # Duplicado dentro de pendingCards y contra cards (app: un unico Set sobre cards+pendingCards)
+        self.assertEqual(self.problem(pendingCards=[ok, dict(ok)]), 'id_de_carta_duplicado_en_pendingCards')
+        self.assertEqual(self.problem(pendingCards=[{'id': 'new-1', 'n': 9, 'player': 'z'}]), 'id_de_carta_duplicado_en_pendingCards')
+
+    def test_pending_cards_are_kept_in_shard_and_counted(self):
+        cat, seed = self.make()
+        cat['collections'][1]['pendingCards'] = [{'id': 'p1', 'n': 3, 'player': 'z'}]
+        out, index = self.run_build(cat, seed)
+        entry = next(c for c in index['collections'] if c['id'] == 'new-set')
+        full = json.loads((out / entry['public_checklist_file']).read_text())
+        self.assertEqual((entry['card_count'], entry['pending_count'], len(full['pendingCards'])), (2, 1, 1))
+
+    def test_omitted_collections_are_reported_with_reason(self):
+        import io, contextlib
+        cat, seed = self.make()
+        cat['collections'][1]['cards'][0]['id'] = 5
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            self.run_build(cat, seed)
+        self.assertIn('checklist_omitido new-set: id_de_carta_no_texto_en_cards', buf.getvalue())
 
     def test_build_is_deterministic(self):
         a = self.run_build(*self.make())[1]
