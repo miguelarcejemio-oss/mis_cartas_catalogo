@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 from scripts.build_site import build
-from scripts.catalog_integrity import HARD, analyze
+from scripts.catalog_integrity import HARD, analyze, identity_losses
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -114,10 +114,51 @@ class CurrentCatalogTests(unittest.TestCase):
         dup = sum(1 for s in by.values() if len(s) > len({v.casefold() for v in s}))
         self.assertLessEqual(dup, 209)
 
-    def test_existing_card_ids_are_not_dropped_from_known_collections(self):
-        # Las colecciones conocidas conservan al menos las cartas actuales (ver PR de estabilidad de IDs).
-        c = next(x for x in self.catalog['collections'] if x['id'] == 'topps-flagship-pl-2627')
-        self.assertGreaterEqual(len(c['cards']), 962)
+    def test_flagship_identities_and_variants_are_conserved(self):
+        """Sustituye al antiguo 'al menos 962 cartas'.
+
+        Cada identidad (y sus variantes) de Flagship en v28 debe seguir existiendo o
+        resolverse por `cardAliases` a una carta existente. Permite una futura
+        deduplicación con migración; detecta pérdidas. No valida la migración de marcas
+        ni la admisión por la app (ver PR de estabilidad).
+        """
+        baseline = json.loads((ROOT / 'tests/fixtures/flagship_identities.json').read_text(encoding='utf-8'))
+        c = next((x for x in self.catalog['collections'] if x['id'] == baseline['collection']), None)
+        self.assertIsNotNone(c, 'colección Flagship retirada')
+        self.assertEqual(identity_losses(baseline['cards'], c), {})
+
+
+class IdentityLossTests(unittest.TestCase):
+    BASE = {'a-1': ['gold'], 'a-2': []}
+
+    def coll(self, cards, **extra):
+        return {'id': 'a', 'cards': [dict(c) for c in cards], **extra}
+
+    def test_unchanged_and_additions_pass(self):
+        cards = [{'id': 'a-1', 'parallels': [{'id': 'gold'}]}, {'id': 'a-2'}, {'id': 'a-3'}]
+        self.assertEqual(identity_losses(self.BASE, self.coll(cards)), {})
+
+    def test_removed_card_is_detected(self):
+        r = identity_losses(self.BASE, self.coll([{'id': 'a-1', 'parallels': [{'id': 'gold'}]}]))
+        self.assertEqual(r, {'lost': ['a-2']})
+
+    def test_dedup_with_valid_alias_is_allowed(self):
+        cards = [{'id': 'a-1', 'parallels': [{'id': 'gold'}]}, {'id': 'a-base-2'}]
+        self.assertEqual(identity_losses(self.BASE, self.coll(cards, cardAliases={'a-2': 'a-base-2'})), {})
+
+    def test_alias_to_missing_or_chained_target_is_reported(self):
+        cards = [{'id': 'a-1', 'parallels': [{'id': 'gold'}]}]
+        r = identity_losses(self.BASE, self.coll(cards, cardAliases={'a-2': 'nope'}))
+        self.assertEqual(r, {'lost': ['a-2'], 'bad_aliases': ['a-2']})
+        r = identity_losses({'x': []}, self.coll([{'id': 'z'}], cardAliases={'x': 'y', 'y': 'z'}))
+        self.assertIn('bad_aliases', r)
+
+    def test_lost_variant_is_detected_by_id_or_name_type(self):
+        cards = [{'id': 'a-1', 'parallels': []}, {'id': 'a-2'}]
+        self.assertEqual(identity_losses(self.BASE, self.coll(cards)), {'lost_variants': {'a-1': ['gold']}})
+        base = {'a-1': ['Gold|color']}
+        ok = [{'id': 'a-1', 'parallels': [{'name': 'Gold', 'type': 'color'}]}]
+        self.assertEqual(identity_losses(base, self.coll(ok)), {})
 
 
 if __name__ == '__main__':

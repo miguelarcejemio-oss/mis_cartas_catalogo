@@ -96,6 +96,42 @@ def analyze(catalog):
     return {k: v for k, v in issues.items() if v}
 
 
+def _variant_keys(card):
+    out = set()
+    for p in card.get('parallels') or []:
+        if isinstance(p, dict):
+            if p.get('id'):
+                out.add(p['id'])
+            out.add('%s|%s' % (p.get('name'), p.get('type') or ''))
+    return out
+
+
+def identity_losses(baseline_cards, collection):
+    """Compara identidades guardadas ({id: [variantes]}) con una colección actual.
+
+    Una identidad se conserva si su ID sigue existiendo o si `cardAliases` lo lleva a un
+    ID existente (deduplicación con migración). Devuelve
+    {'lost': [ids], 'bad_aliases': [ids], 'lost_variants': {id: [variantes]}}.
+    Solo informa de pérdidas: no exige que no haya cambios.
+    """
+    cards = {c.get('id'): c for c in _cards(collection)}
+    aliases = collection.get('cardAliases') or {}
+    bad = sorted(k for k, v in aliases.items() if v not in cards or v == k or v in aliases)
+    lost, variants = [], {}
+    for cid, expected in baseline_cards.items():
+        target = cards.get(cid)
+        if target is None and aliases.get(cid) in cards and aliases.get(cid) != cid:
+            target = cards[aliases[cid]]
+        if target is None:
+            lost.append(cid)
+            continue
+        missing = sorted(set(expected) - _variant_keys(target))
+        if missing:
+            variants[cid] = missing
+    out = {'lost': sorted(lost), 'bad_aliases': bad, 'lost_variants': variants}
+    return {k: v for k, v in out.items() if v}
+
+
 def main(argv):
     strict = '--strict' in argv
     args = [a for a in argv if not a.startswith('--')]
