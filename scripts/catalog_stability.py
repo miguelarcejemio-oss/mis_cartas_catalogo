@@ -137,6 +137,10 @@ def admission_problems_for(old, new):
     for card in _rows(old, 'cards'):
         if card.get('id') not in main and not _retained(new, card):
             reasons.append(('id_perdido', card.get('id')))
+    for pending in _rows(old, 'pendingCards'):
+        # compatible() exige que TODA carta antigua, también las pendientes, siga en cards o pendingCards.
+        if pending.get('id') not in allrows:
+            reasons.append(('pendiente_perdida', pending.get('id')))
     for card in _rows(old, 'cards') + _rows(old, 'pendingCards'):
         target = allrows.get(card.get('id'))
         if target is not None:

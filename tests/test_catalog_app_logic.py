@@ -32,8 +32,8 @@ def col(cards, **extra):
     return {'id': 'c', 'name': 'C', 'cards': cards, **extra}
 
 
-def card(cid, parallels=None, **extra):
-    c = {'id': cid, 'n': 1, 'player': 'Jugador', **extra}
+def card(cid, parallels=None, n=1, **extra):
+    c = {'id': cid, 'n': n, 'player': 'Jugador', **extra}
     if parallels is not None:
         c['parallels'] = parallels
     return c
@@ -84,6 +84,15 @@ class ThreeLevelsModelTests(unittest.TestCase):
         self.assertEqual(compare(old, new), {})
         self.assertEqual(admission_problems_for(old['collections'][0], new['collections'][0]), [('checklistVersion_menor', '2>1')])
 
+    def test_pending_card_removed_while_main_card_remains(self):
+        old = col([card('a')], pendingCards=[card('p', n=7)])
+        new = col([card('a')], pendingCards=[])
+        self.assertEqual(admission_problems_for(old, new), [('pendiente_perdida', 'p')])
+        # Integridad del catálogo: también es una pérdida (nivel 1, distinto del 2).
+        self.assertEqual(compare({'collections': [old]}, {'collections': [new]}), {'dropped_cards': {'c': ['p']}})
+        # Sigue admitida si la carta pendiente pasa a cards.
+        self.assertEqual(admission_problems_for(old, col([card('a'), card('p', n=7)])), [])
+
     def test_provisional_card_may_move_to_pending(self):
         prov = card('a', player='Carta 12')
         new = col([], pendingCards=[dict(prov)])
@@ -103,6 +112,9 @@ class RealAppLogicTests(unittest.TestCase):
         'carta_anadida': (col([card('a')]), col([card('a'), card('z')])),
         'carta_perdida': (col([card('a'), card('z')]), col([card('a')])),
         'provisional_a_pendiente': (col([card('a', player='Carta 3')]), col([], pendingCards=[card('a', player='Carta 3')])),
+        'pendiente_retirada_con_main_valida': (col([card('a')], pendingCards=[card('p', n=7)]), col([card('a')], pendingCards=[])),
+        'pendiente_pasa_a_cards': (col([card('a')], pendingCards=[card('p', n=7)]), col([card('a'), card('p', n=7)])),
+        'pendiente_retirada_con_variantes': (col([card('a')], pendingCards=[card('p', [V_GOLD], n=7)]), col([card('a')], pendingCards=[card('p', n=7)])),
         'no_provisional_a_pendiente': (col([card('a')]), col([], pendingCards=[card('a')])),
     }
 
@@ -114,7 +126,7 @@ class RealAppLogicTests(unittest.TestCase):
 
     def test_real_app_rejects_alias_rename_and_lost_variant(self):
         # Reproduce lo que Codex halló en 1.27, ahora con la lógica de 1.25 extraída.
-        for name in ('renombrado_con_alias', 'variante_perdida'):
+        for name in ('renombrado_con_alias', 'variante_perdida', 'pendiente_retirada_con_main_valida'):
             old, new = self.SCENARIOS[name]
             self.assertFalse(run({'op': 'compatible', 'old': old, 'new': new})['result'], name)
             self.assertFalse(run({'op': 'canReplace', 'old': old, 'new': new})['result'], name)
