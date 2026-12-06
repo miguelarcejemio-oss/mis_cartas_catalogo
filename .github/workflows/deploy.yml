@@ -8,10 +8,9 @@ on:
   schedule:
     - cron: '17 */6 * * *'
 
+# Permisos mínimos: lectura por defecto; cada job pide solo lo que necesita.
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: read
 
 concurrency:
   group: pages
@@ -20,6 +19,8 @@ concurrency:
 jobs:
   detect-updates:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write  # solo para confirmar el catálogo actualizado (git push)
 
     steps:
       - name: Checkout
@@ -42,6 +43,27 @@ jobs:
           python scripts/detect_updates.py
           python validate_catalog.py catalogo.json
 
+      # El candidato ya está generado y NADA se ha confirmado ni publicado todavía.
+      # Si falla (código 1 o 2), el job termina aquí: no se confirma, no se despliega y
+      # el catálogo publicado (HEAD) se conserva. Código 2 = no se pudo comparar.
+      - name: Publication guards (candidate vs published)
+        run: |
+          mkdir -p "$RUNNER_TEMP/gate"
+          git show HEAD:catalogo.json > "$RUNNER_TEMP/gate/catalogo.publicado.json" || rm -f "$RUNNER_TEMP/gate/catalogo.publicado.json"
+          python scripts/publish_gate.py \
+            --previous "$RUNNER_TEMP/gate/catalogo.publicado.json" \
+            --candidate catalogo.json \
+            --build-site "$RUNNER_TEMP/gate/site-candidato" \
+            --report "$RUNNER_TEMP/gate/informe.json"
+
+      - name: Upload guards report
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: informe-guardas
+          path: ${{ runner.temp }}/gate/informe.json
+          if-no-files-found: ignore
+
       - name: Commit detected updates
         run: |
           if git diff --quiet; then
@@ -60,6 +82,11 @@ jobs:
     if: ${{ needs.detect-updates.result == 'success' }}
     runs-on: ubuntu-latest
 
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -75,6 +102,9 @@ jobs:
 
       - name: Build verified public site
         run: python scripts/build_site.py
+
+      - name: Validate generated index and checklists
+        run: python scripts/publish_gate.py --validate-site site
 
       - name: Upload site
         uses: actions/upload-pages-artifact@v4
