@@ -5,6 +5,7 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 from scripts.build_app_index import build_app_index
 from scripts.publish_gate import (EXIT_BLOCKED, EXIT_NOT_COMPARED, EXIT_OK, Report, check_catalogs, evaluate, main,
@@ -172,7 +173,8 @@ class MissingPreviousTests(unittest.TestCase):
     def test_cli_exit_codes_and_report(self):
         (self.root / 'prev.json').write_text(json.dumps(previous()))
         rep = self.root / 'rep.json'
-        base = ['--candidate', str(self.root / 'cand.json'), '--exceptions', str(self.root / 'x.json'), '--report', str(rep)]
+        base = ['--candidate', str(self.root / 'cand.json'), '--exceptions', str(self.root / 'x.json'), '--report', str(rep),
+                '--allow-missing-index']  # entorno mínimo de prueba: sin sitio ni índice
         with contextlib.redirect_stdout(io.StringIO()):
             self.assertEqual(main(['--previous', str(self.root / 'prev.json')] + base), EXIT_OK)
             self.assertEqual(json.loads(rep.read_text())['exit_code'], 0)
@@ -274,9 +276,43 @@ class IndexValidationTests(unittest.TestCase):
         data = self.index(); data['collections'] = data['collections'][1:]; self.write_index(data)
         self.assertIn('indice_pierde_entradas_de_la_semilla', codes(self.validate()))
 
-    def test_missing_index_is_not_assumed_valid(self):
+    def test_missing_index_blocks_in_production(self):
         (self.site / 'catalog-index.json').unlink()
-        self.assertEqual(self.validate().exit_code, EXIT_NOT_COMPARED)
+        r = self.validate()
+        self.assertEqual((codes(r), r.exit_code), (['indice_ausente'], EXIT_BLOCKED))
+
+    def test_missing_index_blocks_even_without_seed(self):
+        # Antes: sin semilla solo se anotaba «entorno mínimo» y se publicaba sin índice.
+        (self.site / 'catalog-index.json').unlink()
+        (self.root / 'importaciones/app_catalog_index_v125.json').unlink()
+        r = self.validate()
+        self.assertEqual((codes(r), r.exit_code), (['indice_ausente'], EXIT_BLOCKED))
+        self.assertIn('tampoco hay semilla', r.blocking[0]['detail'])
+        r = Report(); validate_index_and_checklists(self.site, r, None)
+        self.assertEqual(codes(r), ['indice_ausente'])
+
+    def test_missing_index_only_tolerated_with_explicit_minimal_flag(self):
+        (self.site / 'catalog-index.json').unlink()
+        r = Report(); validate_index_and_checklists(self.site, r, None, require_index=False)
+        self.assertEqual((codes(r), r.exit_code), ([], EXIT_OK))
+
+    def test_validate_site_cli_blocks_when_index_absent_without_seed(self):
+        (self.site / 'catalog-index.json').unlink()
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(main(['--validate-site', str(self.site)]), EXIT_BLOCKED)
+
+    def test_index_entry_with_null_cards_or_pendingcards_blocks(self):
+        for key in ('cards', 'pendingCards'):
+            data = self.index(); data['collections'][-1][key] = None; self.write_index(data)
+            r = self.validate()
+            self.assertEqual(codes(r), ['indice_o_checklists_invalidos'], key)
+            self.assertIn(key + '_null', json.dumps(r.blocking))
+            data = self.index(); data['collections'][-1].pop(key, None); self.write_index(data)
+        data = self.index(); data['collections'][-1]['cards'] = 'no-lista'; self.write_index(data)
+        self.assertIn('cards_no_es_lista', json.dumps(self.validate().blocking))
+        data = self.index(); data['collections'][-1].pop('cards', None); data['collections'][-1].pop('pendingCards', None)
+        self.write_index(data)  # ausentes (no null) siguen siendo válidos para la app
+        self.assertEqual(codes(self.validate()), [])
 
     def test_empty_or_unreadable_index_blocks(self):
         self.write_index({'collections': []})
@@ -285,10 +321,100 @@ class IndexValidationTests(unittest.TestCase):
         self.assertEqual(codes(self.validate()), ['indice_ilegible'])
 
 
+class AppContractTests(unittest.TestCase):
+    """cards:null y pendingCards:null en el propio catálogo: la app los rechaza (null != ausente)."""
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory(); self.addCleanup(self.tmp.cleanup)
+        self.root = Path(self.tmp.name)
+        (self.root / 'prev.json').write_text(json.dumps(previous()))
+
+    def evaluate(self, cand):
+        (self.root / 'cand.json').write_text(json.dumps(cand))
+        return evaluate(self.root / 'prev.json', self.root / 'cand.json', root=self.root, allow_missing_index=True)
+
+    def test_cards_null_blocks(self):
+        cand = previous(); cand['collections'][1]['cards'] = None
+        r = self.evaluate(cand)
+        self.assertEqual(r.exit_code, EXIT_BLOCKED)
+        self.assertIn('cards_null', codes(r))
+
+    def test_pending_cards_null_blocks(self):
+        cand = previous(); cand['collections'][0]['pendingCards'] = None
+        r = self.evaluate(cand)
+        self.assertEqual(r.exit_code, EXIT_BLOCKED)
+        self.assertIn('pendingCards_null', codes(r))
+
+    def test_non_list_blocks_and_absent_is_valid(self):
+        cand = previous(); cand['collections'][1]['cards'] = {}
+        self.assertIn('cards_no_es_lista', codes(self.evaluate(cand)))
+        cand = previous(); cand['collections'][0].pop('pendingCards')  # ausente: no es null (pero pierde una pendiente)
+        self.assertNotIn('pendingCards_null', codes(self.evaluate(cand)))
+
+    def test_null_is_blocked_even_if_previous_already_had_it(self):
+        prev = previous(); prev['collections'][1]['cards'] = None
+        (self.root / 'prev.json').write_text(json.dumps(prev))
+        cand = copy.deepcopy(prev)
+        self.assertIn('cards_null', codes(self.evaluate(cand)))  # la app no admitiría el catálogo, esté ya publicado o no
+
+    def test_missing_site_in_production_blocks(self):
+        (self.root / 'cand.json').write_text(json.dumps(previous()))
+        r = evaluate(self.root / 'prev.json', self.root / 'cand.json', root=self.root)  # producción: sin --site
+        self.assertEqual((codes(r), r.exit_code), (['indice_no_validado'], EXIT_BLOCKED))
+
+
+class ArtifactBindingTests(unittest.TestCase):
+    """Las guardas identifican el artefacto exacto; el despliegue solo acepta ese artefacto."""
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory(); self.addCleanup(self.tmp.cleanup)
+        self.root = Path(self.tmp.name); (self.root / 'importaciones').mkdir()
+        self.cat = catalog(col('x', [card('x-1')]), col('y', [card('y-1')]))
+        (self.root / 'importaciones/app_catalog_index_v125.json').write_text(json.dumps({'schema_version': 1, 'collections': [
+            {'id': 'x', 'name': 'X', 'cards': [], 'card_count': 1}]}))
+        (self.root / 'cand.json').write_text(json.dumps(self.cat)); (self.root / 'prev.json').write_text(json.dumps(self.cat))
+        self.site = self.root / 'site'; self.site.mkdir()
+        build_app_index(self.root, self.site, self.cat); (self.site / 'catalogo.json').write_text(json.dumps(self.cat))
+
+    def digest(self, name):
+        import hashlib
+        return hashlib.sha256((self.site / name).read_bytes()).hexdigest()
+
+    def validate(self, catalog_hash, index_hash):
+        with contextlib.redirect_stdout(io.StringIO()):
+            return main(['--validate-site', str(self.site), '--root', str(self.root), '--expect-catalog-sha256', catalog_hash, '--expect-index-sha256', index_hash])
+
+    def test_exact_artifact_is_accepted_and_any_difference_blocks(self):
+        good = (self.digest('catalogo.json'), self.digest('catalog-index.json'))
+        self.assertEqual(self.validate(*good), EXIT_OK)
+        self.assertEqual(self.validate('0' * 64, good[1]), EXIT_BLOCKED)   # catálogo distinto
+        self.assertEqual(self.validate(good[0], '0' * 64), EXIT_BLOCKED)   # índice distinto
+        (self.site / 'catalogo.json').write_text(json.dumps(catalog(col('x', [card('x-1')]))))  # alterado tras las guardas
+        self.assertEqual(self.validate(*good), EXIT_BLOCKED)
+
+    def test_guard_emits_the_hashes_of_the_artifact_it_approved(self):
+        out = self.root / 'gh_output'
+        with mock.patch.dict('os.environ', {'GITHUB_OUTPUT': str(out)}), contextlib.redirect_stdout(io.StringIO()):
+            code = main(['--previous', str(self.root / 'prev.json'), '--candidate', str(self.root / 'cand.json'), '--site', str(self.site), '--root', str(self.root),
+                         '--exceptions', str(self.root / 'x.json')])
+        self.assertEqual(code, EXIT_OK)
+        values = dict(line.split('=', 1) for line in out.read_text().split())
+        import hashlib
+        self.assertEqual(values['catalog_sha256'], hashlib.sha256((self.root / 'cand.json').read_bytes()).hexdigest())
+        self.assertEqual(values['index_sha256'], self.digest('catalog-index.json'))
+
+    def test_guard_emits_nothing_when_blocked(self):
+        out = self.root / 'gh_output'
+        bad = catalog(col('x', [card('x-1')]))  # pierde la colección y
+        (self.root / 'cand.json').write_text(json.dumps(bad))
+        with mock.patch.dict('os.environ', {'GITHUB_OUTPUT': str(out)}), contextlib.redirect_stdout(io.StringIO()):
+            code = main(['--previous', str(self.root / 'prev.json'), '--candidate', str(self.root / 'cand.json'), '--site', str(self.site), '--root', str(self.root),
+                         '--exceptions', str(self.root / 'x.json')])
+        self.assertEqual(code, EXIT_BLOCKED); self.assertFalse(out.exists())
+
+
 class RealCatalogTests(unittest.TestCase):
     def test_current_catalog_against_itself_passes_with_known_defects_as_existing(self):
         path = Path(__file__).resolve().parents[1] / 'catalogo.json'
-        r = evaluate(path, path)
+        r = evaluate(path, path, allow_missing_index=True)
         self.assertEqual((codes(r), r.exit_code), ([], EXIT_OK))
         self.assertGreater(r.existing.get('empty_collection', 0), 0)
 

@@ -10,6 +10,12 @@ Uso:
   python scripts/publish_gate.py --previous catalogo.publicado.json --candidate catalogo.json \
          [--site DIR | --build-site DIR] [--exceptions FILE] [--report FILE] [--block-on-admission]
   python scripts/publish_gate.py --validate-site DIR      # solo índice y checklists
+        [--expect-catalog-sha256 H --expect-index-sha256 H]  # el despliegue verifica el artefacto exacto que superó las guardas
+
+El catálogo «publicado» (--previous) lo produce scripts/published_reference.py: el del último despliegue
+exitoso VERIFICADO por contenido, nunca HEAD por suposición.
+En producción el índice es OBLIGATORIO: si falta se bloquea aunque falte también la semilla
+(--allow-missing-index solo existe para entornos mínimos de prueba).
 
 Códigos de salida:  0 = puede publicarse;  1 = BLOQUEADO por una regresión;
                     2 = BLOQUEADO porque no se pudo comparar (falta/ilegible la versión
@@ -142,6 +148,21 @@ def _apply_exceptions(problems, exceptions):
     return remaining, authorized
 
 
+def app_contract_problems(catalog):
+    """Rechazos de validCatalogCollections() (app) sobre el propio catálogo: `cards` y `pendingCards`, si
+    existen, deben ser listas. `null` NO es lo mismo que ausente: la app lo rechaza (y con él el catálogo
+    entero). Bloquea siempre, también si ya estuviera publicado: la app no lo admitiría."""
+    bad = {}
+    for position, col in enumerate(catalog.get('collections') or []):
+        if not isinstance(col, dict):
+            bad.setdefault('coleccion_no_objeto', []).append(position)
+            continue
+        for key in ('cards', 'pendingCards'):
+            if key in col and not isinstance(col[key], list):
+                bad.setdefault(key + '_no_es_lista' if col[key] is not None else key + '_null', []).append(col.get('id', position))
+    return bad
+
+
 def check_catalogs(previous, candidate, report, exceptions=None, block_on_admission=False):
     prev_issues, cand_issues = analyze(previous), analyze(candidate)
     # 1. Integridad del catálogo: fallos duros siempre bloquean.
@@ -178,15 +199,20 @@ def check_catalogs(previous, candidate, report, exceptions=None, block_on_admiss
     return report
 
 
-def validate_index_and_checklists(site, report, seed_path=None):
-    """Replica validCatalogCollections() (app.js) y las comprobaciones de PublicCatalog.load()."""
+def validate_index_and_checklists(site, report, seed_path=None, require_index=True):
+    """Replica validCatalogCollections() (app.js) y las comprobaciones de PublicCatalog.load().
+
+    require_index=True (producción): si falta el índice SE BLOQUEA, tenga o no tenga el repositorio la
+    semilla; la ausencia de semilla no exime de publicar un índice. require_index=False solo para pruebas
+    de entornos mínimos."""
     site = Path(site)
     index_path = site / 'catalog-index.json'
     if not index_path.exists():
-        if seed_path and Path(seed_path).exists():
-            report.not_compared.append(f'falta {index_path}: índice no validado')
+        if require_index:
+            report.block('indice_ausente', f'falta {index_path}: no se publica sin índice'
+                         + ('' if seed_path and Path(seed_path).exists() else ' (tampoco hay semilla: no es una excusa)'))
         else:
-            report.notes.append('sin importaciones/app_catalog_index_v125.json: no hay índice que validar (entorno mínimo)')
+            report.notes.append('sin índice (entorno mínimo, --allow-missing-index): no hay índice que validar')
         return report
     try:
         index = load_json(index_path)
@@ -208,10 +234,10 @@ def validate_index_and_checklists(site, report, seed_path=None):
             bad.append((cid, 'sin_name')); continue
         rows = []
         for key in ('cards', 'pendingCards'):
-            if entry.get(key) is not None and not isinstance(entry[key], list):
-                bad.append((cid, key + '_no_es_lista'))
+            if key in entry and not isinstance(entry[key], list):  # null incluido: la app lo rechaza
+                bad.append((cid, key + ('_null' if entry[key] is None else '_no_es_lista')))
             else:
-                rows += entry.get(key) or []
+                rows += entry.get(key, [])
         ids = set()
         for row in rows:
             if (not isinstance(row, dict) or not isinstance(row.get('id'), str) or not row['id'] or row['id'] in ids
@@ -265,7 +291,8 @@ def build_candidate_site(root, destination):
     return build(Path(root), Path(destination))
 
 
-def evaluate(previous_path, candidate_path, site=None, root=ROOT, exceptions_path=None, block_on_admission=False):
+def evaluate(previous_path, candidate_path, site=None, root=ROOT, exceptions_path=None, block_on_admission=False,
+             allow_missing_index=False):
     report = Report()
     try:
         previous = load_json(previous_path)
@@ -280,11 +307,33 @@ def evaluate(previous_path, candidate_path, site=None, root=ROOT, exceptions_pat
     except (OSError, ValueError) as exc:
         report.block('candidato_ilegible', str(exc))
         return report
+    for code, ids in app_contract_problems(candidate).items():
+        report.block(code, ids[:20] if len(ids) <= 20 else ids[:20] + [f'… {len(ids)} en total'])
     if previous is not None:
-        check_catalogs(previous, candidate, report, load_exceptions(exceptions_path), block_on_admission)
+        try:
+            check_catalogs(previous, candidate, report, load_exceptions(exceptions_path), block_on_admission)
+        except (TypeError, AttributeError, KeyError) as exc:  # estructura que la app tampoco admitiría
+            report.block('catalogo_con_estructura_invalida', f'{type(exc).__name__}: {exc}')
     if site:
-        validate_index_and_checklists(site, report, Path(root) / 'importaciones/app_catalog_index_v125.json')
+        validate_index_and_checklists(site, report, Path(root) / 'importaciones/app_catalog_index_v125.json',
+                                      require_index=not allow_missing_index)
+    elif not allow_missing_index:
+        report.block('indice_no_validado', 'no se indicó --site/--build-site: el índice es obligatorio en producción')
     return report
+
+
+def emit_artifact_hashes(candidate_path, site):
+    """Identifica el artefacto exacto que superó las guardas (para que el despliegue lo verifique)."""
+    digests = {'catalog_sha256': hashlib.sha256(Path(candidate_path).read_bytes()).hexdigest()}
+    index = Path(site) / 'catalog-index.json'
+    if index.exists():
+        digests['index_sha256'] = hashlib.sha256(index.read_bytes()).hexdigest()
+    target = os.environ.get('GITHUB_OUTPUT')
+    if target:
+        with open(target, 'a', encoding='utf-8') as fh:
+            fh.writelines(f'{k}={v}\n' for k, v in digests.items())
+    print('artefacto verificado: ' + ', '.join(f'{k}={v[:12]}…' for k, v in digests.items()))
+    return digests
 
 
 def main(argv=None):
@@ -293,9 +342,23 @@ def main(argv=None):
     ap.add_argument('--site'); ap.add_argument('--build-site')
     ap.add_argument('--validate-site'); ap.add_argument('--exceptions', default=str(ROOT / 'publicacion_excepciones.json'))
     ap.add_argument('--report'); ap.add_argument('--block-on-admission', action='store_true')
+    ap.add_argument('--allow-missing-index', action='store_true', help='solo entornos mínimos de prueba; en producción NO usar')
+    ap.add_argument('--reference-info', help='referencia.json de published_reference.py (se incorpora al informe)')
+    ap.add_argument('--expect-catalog-sha256'); ap.add_argument('--expect-index-sha256')
+    ap.add_argument('--root', default=str(ROOT), help='raíz del repositorio (semilla del índice); solo pruebas')
     args = ap.parse_args(argv)
+    root = Path(args.root)
     if args.validate_site:
-        report = validate_index_and_checklists(args.validate_site, Report(), ROOT / 'importaciones/app_catalog_index_v125.json')
+        report = validate_index_and_checklists(args.validate_site, Report(), root / 'importaciones/app_catalog_index_v125.json',
+                                               require_index=not args.allow_missing_index)
+        for flag, name, label in ((args.expect_catalog_sha256, 'catalogo.json', 'catalogo'), (args.expect_index_sha256, 'catalog-index.json', 'indice')):
+            if flag:
+                target = Path(args.validate_site) / name
+                actual = hashlib.sha256(target.read_bytes()).hexdigest() if target.exists() else None
+                if actual != flag:
+                    report.block(f'artefacto_distinto_del_que_supero_las_guardas_{label}', {'esperado': flag, 'actual': actual})
+                else:
+                    report.notes.append(f'{name} coincide con el artefacto que superó las guardas ({flag[:12]}…)')
     else:
         if not args.previous:
             ap.error('--previous es obligatorio (o use --validate-site)')
@@ -304,13 +367,20 @@ def main(argv=None):
         if args.build_site:
             try:
                 Path(args.build_site).parent.mkdir(parents=True, exist_ok=True)
-                build_candidate_site(ROOT, args.build_site)
+                build_candidate_site(root, args.build_site)
                 site = args.build_site
             except Exception as exc:  # build_site rechaza catálogos inválidos (ValueError) o falla al leer
                 build_error = f'{type(exc).__name__}: {exc}'
-        report = evaluate(args.previous, args.candidate, site, ROOT, args.exceptions, args.block_on_admission)
+        report = evaluate(args.previous, args.candidate, site, root, args.exceptions, args.block_on_admission,
+                          args.allow_missing_index)
         if build_error:
             report.block('build_site_rechaza_el_candidato', build_error)
+        if args.reference_info and Path(args.reference_info).exists():
+            ref = load_json(args.reference_info)
+            if ref.get('verified'):
+                report.notes.append(f"referencia de lo publicado: commit {ref['reference_commit'][:7]} (despliegue {ref['deployment_id']})")
+        if site and report.exit_code == EXIT_OK:
+            emit_artifact_hashes(args.candidate, site)
     print(report.text())
     if args.report:
         Path(args.report).write_text(json.dumps(report.as_dict(), ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
