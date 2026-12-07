@@ -8,10 +8,9 @@ on:
   schedule:
     - cron: '17 */6 * * *'
 
+# Permisos mínimos: lectura por defecto; cada job pide solo lo que necesita.
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: read
 
 concurrency:
   group: pages
@@ -20,10 +19,20 @@ concurrency:
 jobs:
   detect-updates:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write      # solo para confirmar el catálogo actualizado (git push)
+      deployments: read    # solo para identificar el último despliegue exitoso (referencia de lo publicado)
+    # Identifican el commit y el artefacto EXACTOS que superaron las guardas; el despliegue los exige.
+    outputs:
+      commit: ${{ steps.record.outputs.commit }}
+      catalog_sha256: ${{ steps.gate.outputs.catalog_sha256 }}
+      index_sha256: ${{ steps.gate.outputs.index_sha256 }}
 
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # la referencia de lo publicado se verifica contra el historial
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -42,6 +51,41 @@ jobs:
           python scripts/detect_updates.py
           python validate_catalog.py catalogo.json
 
+      # Lo PUBLICADO no es HEAD: es el último despliegue exitoso, verificado por contenido (SHA-256 de lo que
+      # sirve Pages frente a los commits). Si no se puede identificar o verificar, el job falla (código 2) y
+      # no se asume equivalencia con HEAD.
+      - name: Published reference (last successful deployment, verified)
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/gate"
+          python scripts/published_reference.py \
+            --out "$RUNNER_TEMP/gate/catalogo.publicado.json" \
+            --info "$RUNNER_TEMP/gate/referencia.json"
+
+      # El candidato ya está generado y NADA se ha confirmado ni publicado todavía.
+      # Si falla (código 1 o 2), el job termina aquí: no se confirma, no se despliega y
+      # lo publicado se conserva. Código 2 = no se pudo comparar.
+      - name: Publication guards (candidate vs published)
+        id: gate
+        run: |
+          python scripts/publish_gate.py \
+            --previous "$RUNNER_TEMP/gate/catalogo.publicado.json" \
+            --reference-info "$RUNNER_TEMP/gate/referencia.json" \
+            --candidate catalogo.json \
+            --build-site "$RUNNER_TEMP/gate/site-candidato" \
+            --report "$RUNNER_TEMP/gate/informe.json"
+
+      - name: Upload guards report
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: informe-guardas
+          path: |
+            ${{ runner.temp }}/gate/informe.json
+            ${{ runner.temp }}/gate/referencia.json
+          if-no-files-found: ignore
+
       - name: Commit detected updates
         run: |
           if git diff --quiet; then
@@ -55,26 +99,60 @@ jobs:
           git commit -m "Actualizar catálogo automáticamente"
           git push
 
+      # Commit exacto que superó las guardas (el confirmado, o el actual si no hubo cambios).
+      - name: Record exact commit
+        id: record
+        run: echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
   deploy:
     needs: detect-updates
     if: ${{ needs.detect-updates.result == 'success' }}
     runs-on: ubuntu-latest
+
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
 
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
-      - name: Checkout
+      # Se despliega EXACTAMENTE el commit que superó las guardas, no «lo último de main».
+      - name: Require provenance of the guarded artifact
+        env:
+          COMMIT: ${{ needs.detect-updates.outputs.commit }}
+          CATALOG_SHA256: ${{ needs.detect-updates.outputs.catalog_sha256 }}
+          INDEX_SHA256: ${{ needs.detect-updates.outputs.index_sha256 }}
+        run: |
+          for v in COMMIT CATALOG_SHA256 INDEX_SHA256; do
+            if [ -z "${!v}" ]; then echo "::error::falta $v: no se puede identificar el artefacto que superó las guardas"; exit 1; fi
+          done
+
+      - name: Checkout the guarded commit
         uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ needs.detect-updates.outputs.commit }}
+
+      - name: Verify checked-out commit
+        env:
+          COMMIT: ${{ needs.detect-updates.outputs.commit }}
+        run: test "$(git rev-parse HEAD)" = "$COMMIT"
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
       - name: Build verified public site
         run: python scripts/build_site.py
+
+      - name: Validate generated index and checklists (exact guarded artifact)
+        env:
+          CATALOG_SHA256: ${{ needs.detect-updates.outputs.catalog_sha256 }}
+          INDEX_SHA256: ${{ needs.detect-updates.outputs.index_sha256 }}
+        run: |
+          python scripts/publish_gate.py --validate-site site \
+            --expect-catalog-sha256 "$CATALOG_SHA256" --expect-index-sha256 "$INDEX_SHA256"
 
       - name: Upload site
         uses: actions/upload-pages-artifact@v4
