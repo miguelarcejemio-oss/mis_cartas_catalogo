@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-11T15:10:20Z",
+  "checked_at": "2026-12-12T09:39:40Z",
   "schema_version": 4,
   "checked_sources": [
     {
       "name": "Panini España - verificación oficial",
       "type": "official_verification",
       "status": "ok",
-      "fingerprint": "eb74fb05d0923af82b5f9e28b873c9e687b76cab1a0b4fe7d631112f229c4e99"
+      "fingerprint": "741daae33e4ce1e746aa746b77f2b405beccb72c0b9f9adab3db2ebebd463314"
     },
     {
       "name": "Topps España - verificación oficial",
@@ -22,7 +22,7 @@
       "name": "Índice externo de colecciones",
       "type": "catalog_index",
       "status": "ok",
-      "fingerprint": "35e36ddef27cff9a6bbe63b2b759cfc8912a8ef0d83edc6834f703c8220c22e8"
+      "fingerprint": "3817877595b6d345282dd5edd12e470e322b26aae19a57812c5134462cf7243f"
     },
     {
       "name": "Novedades de colecciones",
