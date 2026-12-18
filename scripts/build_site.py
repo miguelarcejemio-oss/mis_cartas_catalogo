@@ -36,6 +36,15 @@ def build(root=ROOT, destination=None):
         shutil.copy2(root / name, destination / name)
     if (root / 'catalog-health.json').exists():
         shutil.copy2(root / 'catalog-health.json', destination / 'catalog-health.json')
+    # Fragmentos de checklist que catalog-index.json referencia (public_checklist_file).
+    # Las APK instaladas los piden en <base>/checklists/<id>-<sha256[:16]>.json.
+    shards = root / 'checklists'
+    if shards.is_dir():
+        target = destination / 'checklists'
+        target.mkdir(exist_ok=True)
+        for source in shards.iterdir():
+            if source.is_file() and source.suffix.lower() == '.json':
+                shutil.copy2(source, target / source.name)
     covers = destination / 'portadas'
     covers.mkdir(exist_ok=True)
     for source in (root / 'portadas').iterdir():
