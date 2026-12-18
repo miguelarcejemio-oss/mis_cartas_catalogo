@@ -161,4 +161,16 @@ jobs:
 
       - name: Deploy to GitHub Pages
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      # 7 de 54 despliegues (2026-11-23 a 2026-12-08) fallaron aquí con «No artifacts named "github-pages"
+      # were found» tras subir el artefacto bien; cada uno dejó la web pública 10-33 h sin actualizar.
+      # Un único reintento dentro de la misma ejecución (≈ 10 s, repositorio público = sin coste).
+      - name: Retry deploy once (artifact not yet visible)
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 45
+      - name: Deploy to GitHub Pages (retry)
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
