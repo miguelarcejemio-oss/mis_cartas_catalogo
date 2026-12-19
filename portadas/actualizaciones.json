@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T05:16:34Z",
+  "checked_at": "2026-12-19T12:09:56Z",
   "schema_version": 4,
   "checked_sources": [
     {
@@ -22,13 +22,13 @@
       "name": "Índice externo de colecciones",
       "type": "catalog_index",
       "status": "ok",
-      "fingerprint": "2b885ce56619eefc1f0787b37b9b71cf4e9bfc2e4e809797bb8366f790a03ac9"
+      "fingerprint": "c5b8f1b099bcab8c7d79f67f789e417ce130c235d222efed8fb119be38f95052"
     },
     {
       "name": "Novedades de colecciones",
       "type": "recent_collections",
       "status": "ok",
-      "fingerprint": "45a6f25ac197177f20d9ce32ee227638489ee5c2de3521bcf64afc9b25d270f1"
+      "fingerprint": "b2d8e2f2feee842a15e05449df85754a3ca63b8442de37334075eeeb454c68ab"
     }
   ],
   "pending_review": [],
