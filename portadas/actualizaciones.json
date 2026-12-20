@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T12:20:54Z",
+  "checked_at": "2026-12-20T17:27:05Z",
   "schema_version": 4,
   "checked_sources": [
     {
@@ -22,7 +22,7 @@
       "name": "Índice externo de colecciones",
       "type": "catalog_index",
       "status": "ok",
-      "fingerprint": "eb41889359dc0494b27e930d668ccd7d785c0e3f1080a1a8294ffa23d49b8b0a"
+      "fingerprint": "aa80658e409746c5ba190c577cb3a698dffb0415760b5ebbbb56c63b6ce3c0a3"
     },
     {
       "name": "Novedades de colecciones",
