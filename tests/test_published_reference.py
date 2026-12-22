@@ -243,7 +243,11 @@ class WorkflowBindingTests(unittest.TestCase):
         detect = self.job('detect-updates')
         gate = detect[detect.index('Publication guards'):detect.index('Upload guards report')]
         self.assertNotIn('continue-on-error', gate); self.assertNotIn('|| true', gate)
-        self.assertNotIn('continue-on-error', self.text)
+        # continue-on-error solo se admite en el paso que despliega a Pages (reintento por visibilidad del
+        # artefacto); jamas en las guardas ni en ningun otro paso.
+        self.assertEqual(self.text.count('continue-on-error'), self.text.count(
+            'id: deployment\n        continue-on-error: true\n        uses: actions/deploy-pages@v4'))
+        self.assertNotIn('continue-on-error', self.job('detect-updates'))
         self.assertIn("needs.detect-updates.result == 'success'", self.job('deploy'))
 
     def test_yaml_is_valid_and_structure_is_as_expected(self):
