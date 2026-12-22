@@ -116,7 +116,7 @@ jobs:
 
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
 
     steps:
       # Se despliega EXACTAMENTE el commit que superó las guardas, no «lo último de main».
@@ -167,10 +167,11 @@ jobs:
       # 7 de 54 despliegues (2026-11-23 a 2026-12-08) fallaron aquí con «No artifacts named "github-pages"
       # were found» tras subir el artefacto bien; cada uno dejó la web pública 10-33 h sin actualizar.
       # Un único reintento dentro de la misma ejecución (≈ 10 s, repositorio público = sin coste).
-      - name: Retry deploy once (artifact not yet visible)
-        id: deployment_retry
+      - name: Wait before retrying deploy (artifact not yet visible)
         if: steps.deployment.outcome == 'failure'
         run: sleep 45
+      # Este paso no tolera fallos: si este segundo intento también falla, el job y la ejecución terminan en error.
       - name: Deploy to GitHub Pages (retry)
+        id: deployment_retry
         if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4

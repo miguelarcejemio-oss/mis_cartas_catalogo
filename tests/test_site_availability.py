@@ -72,3 +72,42 @@ class SiteAvailabilityTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class DeployRetryDoesNotHideDefinitiveFailureTests(unittest.TestCase):
+    """El reintento de Pages solo cubre el fallo transitorio; un fallo definitivo debe poner la ejecución en rojo."""
+
+    @classmethod
+    def setUpClass(cls):
+        try:
+            import yaml
+        except ImportError:  # pragma: no cover
+            raise unittest.SkipTest('PyYAML no instalado')
+        wf = yaml.safe_load((ROOT / '.github/workflows/deploy.yml').read_text(encoding='utf-8'))
+        cls.job = wf['jobs']['deploy']
+        cls.steps = cls.job['steps']
+
+    def idx(self, step_id):
+        return next(i for i, s in enumerate(self.steps) if s.get('id') == step_id)
+
+    def test_only_the_first_pages_deploy_may_continue_on_error(self):
+        flagged = [s for s in self.steps if s.get('continue-on-error')]
+        self.assertEqual([s['id'] for s in flagged], ['deployment'])
+        self.assertTrue(all('deploy-pages' in s['uses'] for s in flagged))
+
+    def test_retry_runs_only_after_a_failure_of_the_first_attempt_and_cannot_be_skipped_silently(self):
+        retry = self.steps[self.idx('deployment_retry')]
+        self.assertEqual(retry['if'], "steps.deployment.outcome == 'failure'")
+        self.assertNotIn('continue-on-error', retry)
+        self.assertTrue(retry['uses'].startswith('actions/deploy-pages@'))
+        self.assertGreater(self.idx('deployment_retry'), self.idx('deployment'))
+
+    def test_exactly_one_retry_and_it_is_the_last_step(self):
+        deploys = [s for s in self.steps if str(s.get('uses', '')).startswith('actions/deploy-pages@')]
+        self.assertEqual(len(deploys), 2)
+        self.assertIs(self.steps[-1], deploys[-1])
+
+    def test_environment_url_falls_back_to_the_retry_output(self):
+        url = self.job['environment']['url']
+        self.assertIn('steps.deployment.outputs.page_url', url)
+        self.assertIn('steps.deployment_retry.outputs.page_url', url)
