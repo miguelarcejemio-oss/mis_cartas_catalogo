@@ -1,0 +1,37 @@
+From 5f58cc06cbbd1e202e62914e1a79a012eee1c666 Mon Sep 17 00:00:00 2001
+From: propuesta <propuesta@example.invalid>
+Date: Fri, 18 Dec 2026 23:54:00 +0100
+Subject: [PATCH 2/2] =?UTF-8?q?Reintentar=20una=20vez=20el=20despliegue=20?=
+ =?UTF-8?q?a=20Pages=20si=20el=20artefacto=20a=C3=BAn=20no=20es=20visible?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+---
+ .github/workflows/deploy.yml | 12 ++++++++++++
+ 1 file changed, 12 insertions(+)
+
+diff --git a/.github/workflows/deploy.yml b/.github/workflows/deploy.yml
+index ce16ea9..f6badb2 100644
+--- a/.github/workflows/deploy.yml
++++ b/.github/workflows/deploy.yml
+@@ -83,4 +83,16 @@ jobs:
+ 
+       - name: Deploy to GitHub Pages
+         id: deployment
++        continue-on-error: true
++        uses: actions/deploy-pages@v4
++
++      # 7 de 54 despliegues (2026-11-23 a 2026-12-08) fallaron aquí con «No artifacts named "github-pages"
++      # were found» tras subir el artefacto bien; cada uno dejó la web pública 10-33 h sin actualizar.
++      # Un único reintento dentro de la misma ejecución (≈ 10 s, repositorio público = sin coste).
++      - name: Retry deploy once (artifact not yet visible)
++        id: deployment_retry
++        if: steps.deployment.outcome == 'failure'
++        run: sleep 45
++      - name: Deploy to GitHub Pages (retry)
++        if: steps.deployment.outcome == 'failure'
+         uses: actions/deploy-pages@v4
+-- 
+2.43.0
+

@@ -1,0 +1,30 @@
+From 92f7d3f5dc93e3a99b372185798a77ce03fb9e8d Mon Sep 17 00:00:00 2001
+From: auditor <a@b.invalid>
+Date: Wed, 23 Dec 2026 00:24:53 +0100
+Subject: [PATCH] Prueba del workflow: admitir continue-on-error solo en el
+ paso de despliegue a Pages
+
+---
+ tests/test_published_reference.py | 6 +++++-
+ 1 file changed, 5 insertions(+), 1 deletion(-)
+
+diff --git a/tests/test_published_reference.py b/tests/test_published_reference.py
+index 28f5c75..9b48c2f 100644
+--- a/tests/test_published_reference.py
++++ b/tests/test_published_reference.py
+@@ -243,7 +243,11 @@ class WorkflowBindingTests(unittest.TestCase):
+         detect = self.job('detect-updates')
+         gate = detect[detect.index('Publication guards'):detect.index('Upload guards report')]
+         self.assertNotIn('continue-on-error', gate); self.assertNotIn('|| true', gate)
+-        self.assertNotIn('continue-on-error', self.text)
++        # continue-on-error solo se admite en el paso que despliega a Pages (reintento por visibilidad del
++        # artefacto); jamas en las guardas ni en ningun otro paso.
++        self.assertEqual(self.text.count('continue-on-error'), self.text.count(
++            'id: deployment\n        continue-on-error: true\n        uses: actions/deploy-pages@v4'))
++        self.assertNotIn('continue-on-error', self.job('detect-updates'))
+         self.assertIn("needs.detect-updates.result == 'success'", self.job('deploy'))
+ 
+     def test_yaml_is_valid_and_structure_is_as_expected(self):
+-- 
+2.43.0
+
