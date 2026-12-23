@@ -68,7 +68,7 @@ No se fusionó `main`, no se desplegó, no se modificó la APK, Supabase ni las 
 1. ¿Corregir la errata `Ahien → Aihen` (no cambia ids)? Propuesta: sí, en una rama aparte.
 2. Las 6 BIS «Last Moment»: conservarlas marcadas como sin verificar hasta localizar su fuente.
 3. +4,1 MB en `catalogo.json`: decidir si importa para datos móviles antes del despliegue.
-4. Las 5 sets promocionales (`smp`, `svp`, `swshp`, `tk-sm-l`, `tk-sm-r`) listan menos cartas que las declaradas por TCGdex (47 menos en total): sin resolver, sin efecto en marcas.
+4. Las 5 sets promocionales (`smp`, `svp`, `swshp`, `tk-sm-l`, `tk-sm-r`) listan menos cartas que las declaradas por TCGdex (46 menos en total; la cifra «47» de un informe anterior era un error de suma): sin resolver, sin efecto en marcas.
 
 ## GO / NO-GO
 - **GO** para revisión independiente de esta rama y para una prueba en un móvil real con la APK actual sobre esta lista (APK sin cambios).

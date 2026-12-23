@@ -1,0 +1,287 @@
+{
+ "app": "/home/claude/work/basewt",
+ "note": "gzip = estimación de lo que enviaría GitHub Pages comprimido; no sustituye la medición en el móvil",
+ "phases": [
+  {
+   "phase": "A primera apertura (perfil limpio)",
+   "total": {
+    "requests": 2,
+    "raw_kB": 1603.5,
+    "gzip_kB": 229.6
+   },
+   "index": {
+    "requests": 2,
+    "raw_kB": 1603.5,
+    "gzip_kB": 229.6
+   },
+   "fragments": {
+    "requests": 0,
+    "raw_kB": 0,
+    "gzip_kB": 0
+   },
+   "catalogo_json_completo": {
+    "requests": 0,
+    "raw_kB": 0,
+    "gzip_kB": 0
+   },
+   "files": []
+  },
+  {
+   "phase": "B segunda apertura, sin cambios",
+   "total": {
+    "requests": 1,
+    "raw_kB": 801.8,
+    "gzip_kB": 114.8
+   },
+   "index": {
+    "requests": 1,
+    "raw_kB": 801.8,
+    "gzip_kB": 114.8
+   },
+   "fragments": {
+    "requests": 0,
+    "raw_kB": 0,
+    "gzip_kB": 0
+   },
+   "catalogo_json_completo": {
+    "requests": 0,
+    "raw_kB": 0,
+    "gzip_kB": 0
+   },
+   "files": []
+  },
+  {
+   "phase": "C el usuario añade 5 colecciones",
+   "total": {
+    "requests": 1,
+    "raw_kB": 14.7,
+    "gzip_kB": 2.6
+   },
+   "index": {
+    "requests": 0,
+    "raw_kB": 0,
+    "gzip_kB": 0
+   },
+   "fragments": {
+    "requests": 1,
+    "raw_kB": 14.7,
+    "gzip_kB": 2.6
+   },
+   "catalogo_json_completo": {
+    "requests": 0,
+    "raw_kB": 0,
+    "gzip_kB": 0
+   },
+   "files": [
+    "checklists/bandai-one-piece-op09-7d0c1dd8155b5aea.json"
+   ]
+  },
+  {
+   "phase": "D apertura posterior, sin cambios (con 5 colecciones añadidas)",
+   "total": {
+    "requests": 1,
+    "raw_kB": 801.8,
+    "gzip_kB": 114.8
+   },
+   "index": {
+    "requests": 1,
+    "raw_kB": 801.8,
+    "gzip_kB": 114.8
+   },
+   "fragments": {
+    "requests": 0,
+    "raw_kB": 0,
+    "gzip_kB": 0
+   },
+   "catalogo_json_completo": {
+    "requests": 0,
+    "raw_kB": 0,
+    "gzip_kB": 0
+   },
+   "files": []
+  },
+  {
+   "phase": "E el sitio publica el catálogo candidato",
+   "total": {
+    "requests": 1,
+    "raw_kB": 801.8,
+    "gzip_kB": 114.8
+   },
+   "index": {
+    "requests": 1,
+    "raw_kB": 801.8,
+    "gzip_kB": 114.8
+   },
+   "fragments": {
+    "requests": 0,
+    "raw_kB": 0,
+    "gzip_kB": 0
+   },
+   "catalogo_json_completo": {
+    "requests": 0,
+    "raw_kB": 0,
+    "gzip_kB": 0
+   },
+   "files": []
+  },
+  {
+   "phase": "F apertura posterior a la actualización, sin cambios",
+   "total": {
+    "requests": 1,
+    "raw_kB": 801.8,
+    "gzip_kB": 114.8
+   },
+   "index": {
+    "requests": 1,
+    "raw_kB": 801.8,
+    "gzip_kB": 114.8
+   },
+   "fragments": {
+    "requests": 0,
+    "raw_kB": 0,
+    "gzip_kB": 0
+   },
+   "catalogo_json_completo": {
+    "requests": 0,
+    "raw_kB": 0,
+    "gzip_kB": 0
+   },
+   "files": []
+  },
+  {
+   "phase": "G cambia el fragmento de UNA colección remota (la del usuario)",
+   "total": {
+    "requests": 2,
+    "raw_kB": 816.5,
+    "gzip_kB": 117.5
+   },
+   "index": {
+    "requests": 1,
+    "raw_kB": 801.8,
+    "gzip_kB": 114.8
+   },
+   "fragments": {
+    "requests": 1,
+    "raw_kB": 14.7,
+    "gzip_kB": 2.7
+   },
+   "catalogo_json_completo": {
+    "requests": 0,
+    "raw_kB": 0,
+    "gzip_kB": 0
+   },
+   "files": [
+    "checklists/bandai-one-piece-op09-6d1caad638ddd956.json"
+   ]
+  },
+  {
+   "phase": "H apertura posterior, sin cambios",
+   "total": {
+    "requests": 1,
+    "raw_kB": 801.8,
+    "gzip_kB": 114.8
+   },
+   "index": {
+    "requests": 1,
+    "raw_kB": 801.8,
+    "gzip_kB": 114.8
+   },
+   "fragments": {
+    "requests": 0,
+    "raw_kB": 0,
+    "gzip_kB": 0
+   },
+   "catalogo_json_completo": {
+    "requests": 0,
+    "raw_kB": 0,
+    "gzip_kB": 0
+   },
+   "files": []
+  }
+ ],
+ "collections_before": {
+  "panini-megacracks-2526": {
+   "cards": 692,
+   "pending": 0,
+   "v": 20,
+   "sha": "",
+   "pu": false
+  },
+  "panini-megacracks-2021": {
+   "cards": 533,
+   "pending": 47,
+   "v": 1,
+   "sha": "6df85d2486d4",
+   "pu": false
+  },
+  "pokemon-sv-151-2023": {
+   "cards": 207,
+   "pending": 0,
+   "v": "2026-10-18",
+   "sha": "d17f833db266",
+   "pu": false
+  },
+  "pokemon-tcgdex-smp": {
+   "cards": 240,
+   "pending": 0,
+   "v": "2026-10-18",
+   "sha": "570d9612b61c",
+   "pu": false
+  },
+  "bandai-one-piece-op09": {
+   "cards": 127,
+   "pending": 0,
+   "v": 1,
+   "sha": "7d0c1dd8155b",
+   "pu": false
+  }
+ },
+ "collections_after": {
+  "panini-megacracks-2526": {
+   "cards": 692,
+   "pending": 0,
+   "v": 20,
+   "sha": "",
+   "pu": false
+  },
+  "panini-megacracks-2021": {
+   "cards": 533,
+   "pending": 47,
+   "v": 1,
+   "sha": "3040f1e2750e",
+   "pu": false
+  },
+  "pokemon-sv-151-2023": {
+   "cards": 207,
+   "pending": 0,
+   "v": "2026-10-18",
+   "sha": "d17f833db266",
+   "pu": false
+  },
+  "pokemon-tcgdex-smp": {
+   "cards": 240,
+   "pending": 0,
+   "v": "2026-10-18",
+   "sha": "570d9612b61c",
+   "pu": false
+  },
+  "bandai-one-piece-op09": {
+   "cards": 127,
+   "pending": 0,
+   "v": 1,
+   "sha": "7d0c1dd8155b",
+   "pu": false
+  }
+ },
+ "corrected_in_app": {
+  "n2526": "Ahien Muñoz",
+  "n2021": "Ahien Muñoz",
+  "q2526": 3,
+  "q2021": 3
+ },
+ "remote_only_update": {
+  "id": "bandai-one-piece-op09",
+  "first_card_after": "Donquixote Rosinante (corregido)",
+  "mark_kept": 2
+ }
+}
