@@ -1,0 +1,1106 @@
+{
+ "status": "PROPUESTA NO ACTIVA",
+ "collection": "panini-megacracks-2627",
+ "tier": "T1",
+ "criterion": "mismo número impreso (normalizado), mismo jugador (normalizado) y sección equivalente, con candidato único en el fragmento APK 1.27",
+ "verification": "Coincidencia interna (catálogo antiguo vs fragmento APK). NO contrastada con el PDF oficial de la 3.ª edición (no se pudo abrir). No activar sin verificación y autorización del propietario.",
+ "activation_note": "Activar = copiar `aliases` a `cardAliases` de la colección y subir checklistVersion. Los ids antiguos deben seguir en pendingCards (la app no consulta alias al admitir).",
+ "counts": {
+  "T1": 121,
+  "T2_revision_manual": 15,
+  "T3_sin_evidencia": 286
+ },
+ "aliases": {
+  "megacracks-2627-3": "el-3",
+  "megacracks-2627-4": "el-4",
+  "megacracks-2627-5": "el-5",
+  "megacracks-2627-6": "el-6",
+  "megacracks-2627-6P": "elp-6",
+  "megacracks-2627-7": "el-7",
+  "megacracks-2627-8": "el-8",
+  "megacracks-2627-8P": "elp-8",
+  "megacracks-2627-9": "el-9",
+  "megacracks-2627-9P": "elp-9",
+  "megacracks-2627-10": "el-10",
+  "megacracks-2627-10P": "elp-10",
+  "megacracks-2627-11": "el-11",
+  "megacracks-2627-11P": "elp-11",
+  "megacracks-2627-12": "el-12",
+  "megacracks-2627-12P": "elp-12",
+  "megacracks-2627-13": "el-13",
+  "megacracks-2627-13P": "elp-13",
+  "megacracks-2627-14": "el-14",
+  "megacracks-2627-14P": "elp-14",
+  "megacracks-2627-15": "el-15",
+  "megacracks-2627-15P": "elp-15",
+  "megacracks-2627-16": "el-16",
+  "megacracks-2627-16P": "elp-16",
+  "megacracks-2627-17": "el-17",
+  "megacracks-2627-17P": "elp-17",
+  "megacracks-2627-18": "el-18",
+  "megacracks-2627-20": "base-20",
+  "megacracks-2627-22": "base-22",
+  "megacracks-2627-23": "base-23",
+  "megacracks-2627-24": "base-24",
+  "megacracks-2627-25": "base-25",
+  "megacracks-2627-26": "base-26",
+  "megacracks-2627-27": "base-27",
+  "megacracks-2627-28": "base-28",
+  "megacracks-2627-29": "base-29",
+  "megacracks-2627-38": "base-38",
+  "megacracks-2627-39": "base-39",
+  "megacracks-2627-40": "base-40",
+  "megacracks-2627-41": "base-41",
+  "megacracks-2627-42": "base-42",
+  "megacracks-2627-43": "base-43",
+  "megacracks-2627-44": "base-44",
+  "megacracks-2627-45": "base-45",
+  "megacracks-2627-46": "base-46",
+  "megacracks-2627-47": "base-47",
+  "megacracks-2627-48": "base-48",
+  "megacracks-2627-56": "base-56",
+  "megacracks-2627-57": "base-57",
+  "megacracks-2627-58": "base-58",
+  "megacracks-2627-59": "base-59",
+  "megacracks-2627-60": "base-60",
+  "megacracks-2627-61": "base-61",
+  "megacracks-2627-62": "base-62",
+  "megacracks-2627-63": "base-63",
+  "megacracks-2627-64": "base-64",
+  "megacracks-2627-65": "base-65",
+  "megacracks-2627-66": "base-66",
+  "megacracks-2627-68": "base-68",
+  "megacracks-2627-69": "base-69",
+  "megacracks-2627-70": "base-70",
+  "megacracks-2627-71": "base-71",
+  "megacracks-2627-74": "base-74",
+  "megacracks-2627-75": "base-75",
+  "megacracks-2627-76": "base-76",
+  "megacracks-2627-77": "base-77",
+  "megacracks-2627-78": "base-78",
+  "megacracks-2627-79": "base-79",
+  "megacracks-2627-80": "base-80",
+  "megacracks-2627-81": "base-81",
+  "megacracks-2627-82": "base-82",
+  "megacracks-2627-83": "base-83",
+  "megacracks-2627-84": "base-84",
+  "megacracks-2627-85": "base-85",
+  "megacracks-2627-86": "base-86",
+  "megacracks-2627-88": "base-88",
+  "megacracks-2627-89": "base-89",
+  "megacracks-2627-90": "base-90",
+  "megacracks-2627-218": "base-218",
+  "megacracks-2627-219": "base-219",
+  "megacracks-2627-220": "base-220",
+  "megacracks-2627-221": "base-221",
+  "megacracks-2627-222": "base-222",
+  "megacracks-2627-223": "base-223",
+  "megacracks-2627-224": "base-224",
+  "megacracks-2627-225": "base-225",
+  "megacracks-2627-226": "base-226",
+  "megacracks-2627-227": "base-227",
+  "megacracks-2627-228": "base-228",
+  "megacracks-2627-229": "base-229",
+  "megacracks-2627-230": "base-230",
+  "megacracks-2627-231": "base-231",
+  "megacracks-2627-232": "base-232",
+  "megacracks-2627-233": "base-233",
+  "megacracks-2627-234": "base-234",
+  "megacracks-2627-379": "en-379",
+  "megacracks-2627-379P": "enp-379",
+  "megacracks-2627-380": "en-380",
+  "megacracks-2627-380P": "enp-380",
+  "megacracks-2627-381": "en-381",
+  "megacracks-2627-381P": "enp-381",
+  "megacracks-2627-382": "en-382",
+  "megacracks-2627-382P": "enp-382",
+  "megacracks-2627-383": "en-383",
+  "megacracks-2627-383P": "enp-383",
+  "megacracks-2627-384": "en-384",
+  "megacracks-2627-384P": "enp-384",
+  "megacracks-2627-385": "en-385",
+  "megacracks-2627-385P": "enp-385",
+  "megacracks-2627-386": "en-386",
+  "megacracks-2627-386P": "enp-386",
+  "megacracks-2627-387": "en-387",
+  "megacracks-2627-387P": "enp-387",
+  "megacracks-2627-388": "vip-388",
+  "megacracks-2627-389": "vip-389",
+  "megacracks-2627-390": "vip-390",
+  "megacracks-2627-391": "vip-391",
+  "megacracks-2627-392": "vip-392",
+  "megacracks-2627-393": "vip-393",
+  "megacracks-2627-394": "vip-394",
+  "megacracks-2627-395": "vip-395"
+ },
+ "evidence": {
+  "megacracks-2627-3": {
+   "to": "el-3",
+   "n": "3",
+   "player_old": "Budimir",
+   "player_new": "Budimir",
+   "section_old": "Elite",
+   "section_new": "Élite"
+  },
+  "megacracks-2627-4": {
+   "to": "el-4",
+   "n": "4",
+   "player_old": "Courtois",
+   "player_new": "Courtois",
+   "section_old": "Elite",
+   "section_new": "Élite"
+  },
+  "megacracks-2627-5": {
+   "to": "el-5",
+   "n": "5",
+   "player_old": "Fede Valverde",
+   "player_new": "Fede Valverde",
+   "section_old": "Elite",
+   "section_new": "Élite"
+  },
+  "megacracks-2627-6": {
+   "to": "el-6",
+   "n": "6",
+   "player_old": "Fermín",
+   "player_new": "Fermín",
+   "section_old": "Elite",
+   "section_new": "Élite"
+  },
+  "megacracks-2627-6P": {
+   "to": "elp-6",
+   "n": "6P",
+   "player_old": "Fermín",
+   "player_new": "Fermín",
+   "section_old": "Elite Power",
+   "section_new": "Élite Power"
+  },
+  "megacracks-2627-7": {
+   "to": "el-7",
+   "n": "7",
+   "player_old": "Giuliano",
+   "player_new": "Giuliano",
+   "section_old": "Elite",
+   "section_new": "Élite"
+  },
+  "megacracks-2627-8": {
+   "to": "el-8",
+   "n": "8",
+   "player_old": "Julián Álvarez",
+   "player_new": "Julián Álvarez",
+   "section_old": "Elite",
+   "section_new": "Élite"
+  },
+  "megacracks-2627-8P": {
+   "to": "elp-8",
+   "n": "8P",
+   "player_old": "Julián Álvarez",
+   "player_new": "Julián Álvarez",
+   "section_old": "Elite Power",
+   "section_new": "Élite Power"
+  },
+  "megacracks-2627-9": {
+   "to": "el-9",
+   "n": "9",
+   "player_old": "Lamine Yamal",
+   "player_new": "Lamine Yamal",
+   "section_old": "Elite",
+   "section_new": "Élite"
+  },
+  "megacracks-2627-9P": {
+   "to": "elp-9",
+   "n": "9P",
+   "player_old": "Lamine Yamal",
+   "player_new": "Lamine Yamal",
+   "section_old": "Elite Power",
+   "section_new": "Élite Power"
+  },
+  "megacracks-2627-10": {
+   "to": "el-10",
+   "n": "10",
+   "player_old": "Mbappé",
+   "player_new": "Mbappé",
+   "section_old": "Elite",
+   "section_new": "Élite"
+  },
+  "megacracks-2627-10P": {
+   "to": "elp-10",
+   "n": "10P",
+   "player_old": "Mbappé",
+   "player_new": "Mbappé",
+   "section_old": "Elite Power",
+   "section_new": "Élite Power"
+  },
+  "megacracks-2627-11": {
+   "to": "el-11",
+   "n": "11",
+   "player_old": "Moleiro",
+   "player_new": "Moleiro",
+   "section_old": "Elite",
+   "section_new": "Élite"
+  },
+  "megacracks-2627-11P": {
+   "to": "elp-11",
+   "n": "11P",
+   "player_old": "Moleiro",
+   "player_new": "Moleiro",
+   "section_old": "Elite Power",
+   "section_new": "Élite Power"
+  },
+  "megacracks-2627-12": {
+   "to": "el-12",
+   "n": "12",
+   "player_old": "Nico Williams",
+   "player_new": "Nico Williams",
+   "section_old": "Elite",
+   "section_new": "Élite"
+  },
+  "megacracks-2627-12P": {
+   "to": "elp-12",
+   "n": "12P",
+   "player_old": "Nico Williams",
+   "player_new": "Nico Williams",
+   "section_old": "Elite Power",
+   "section_new": "Élite Power"
+  },
+  "megacracks-2627-13": {
+   "to": "el-13",
+   "n": "13",
+   "player_old": "Oyarzabal",
+   "player_new": "Oyarzabal",
+   "section_old": "Elite",
+   "section_new": "Élite"
+  },
+  "megacracks-2627-13P": {
+   "to": "elp-13",
+   "n": "13P",
+   "player_old": "Oyarzabal",
+   "player_new": "Oyarzabal",
+   "section_old": "Elite Power",
+   "section_new": "Élite Power"
+  },
+  "megacracks-2627-14": {
+   "to": "el-14",
+   "n": "14",
+   "player_old": "Pablo Fornals",
+   "player_new": "Pablo Fornals",
+   "section_old": "Elite",
+   "section_new": "Élite"
+  },
+  "megacracks-2627-14P": {
+   "to": "elp-14",
+   "n": "14P",
+   "player_old": "Pablo Fornals",
+   "player_new": "Pablo Fornals",
+   "section_old": "Elite Power",
+   "section_new": "Élite Power"
+  },
+  "megacracks-2627-15": {
+   "to": "el-15",
+   "n": "15",
+   "player_old": "Pedri",
+   "player_new": "Pedri",
+   "section_old": "Elite",
+   "section_new": "Élite"
+  },
+  "megacracks-2627-15P": {
+   "to": "elp-15",
+   "n": "15P",
+   "player_old": "Pedri",
+   "player_new": "Pedri",
+   "section_old": "Elite Power",
+   "section_new": "Élite Power"
+  },
+  "megacracks-2627-16": {
+   "to": "el-16",
+   "n": "16",
+   "player_old": "Raphinha",
+   "player_new": "Raphinha",
+   "section_old": "Elite",
+   "section_new": "Élite"
+  },
+  "megacracks-2627-16P": {
+   "to": "elp-16",
+   "n": "16P",
+   "player_old": "Raphinha",
+   "player_new": "Raphinha",
+   "section_old": "Elite Power",
+   "section_new": "Élite Power"
+  },
+  "megacracks-2627-17": {
+   "to": "el-17",
+   "n": "17",
+   "player_old": "Unai Simón",
+   "player_new": "Unai Simón",
+   "section_old": "Elite",
+   "section_new": "Élite"
+  },
+  "megacracks-2627-17P": {
+   "to": "elp-17",
+   "n": "17P",
+   "player_old": "Unai Simón",
+   "player_new": "Unai Simón",
+   "section_old": "Elite Power",
+   "section_new": "Élite Power"
+  },
+  "megacracks-2627-18": {
+   "to": "el-18",
+   "n": "18",
+   "player_old": "Vinícius",
+   "player_new": "Vinícius",
+   "section_old": "Elite",
+   "section_new": "Élite"
+  },
+  "megacracks-2627-20": {
+   "to": "base-20",
+   "n": "20",
+   "player_old": "Sivera",
+   "player_new": "Sivera",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-22": {
+   "to": "base-22",
+   "n": "22",
+   "player_old": "Jonny",
+   "player_new": "Jonny",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-23": {
+   "to": "base-23",
+   "n": "23",
+   "player_old": "Tenaglia",
+   "player_new": "Tenaglia",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-24": {
+   "to": "base-24",
+   "n": "24",
+   "player_old": "Koski",
+   "player_new": "Koski",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-25": {
+   "to": "base-25",
+   "n": "25",
+   "player_old": "Parada",
+   "player_new": "Parada",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-26": {
+   "to": "base-26",
+   "n": "26",
+   "player_old": "Yusi",
+   "player_new": "Yusi",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-27": {
+   "to": "base-27",
+   "n": "27",
+   "player_old": "Benavidez",
+   "player_new": "Benavidez",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-28": {
+   "to": "base-28",
+   "n": "28",
+   "player_old": "Blanco",
+   "player_new": "Blanco",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-29": {
+   "to": "base-29",
+   "n": "29",
+   "player_old": "Guevara",
+   "player_new": "Guevara",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-38": {
+   "to": "base-38",
+   "n": "38",
+   "player_old": "Unai Simón",
+   "player_new": "Unai Simón",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-39": {
+   "to": "base-39",
+   "n": "39",
+   "player_old": "Padilla",
+   "player_new": "Padilla",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-40": {
+   "to": "base-40",
+   "n": "40",
+   "player_old": "Areso",
+   "player_new": "Areso",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-41": {
+   "to": "base-41",
+   "n": "41",
+   "player_old": "Vivian",
+   "player_new": "Vivian",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-42": {
+   "to": "base-42",
+   "n": "42",
+   "player_old": "Paredes",
+   "player_new": "Paredes",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-43": {
+   "to": "base-43",
+   "n": "43",
+   "player_old": "Laporte",
+   "player_new": "Laporte",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-44": {
+   "to": "base-44",
+   "n": "44",
+   "player_old": "Yuri",
+   "player_new": "Yuri",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-45": {
+   "to": "base-45",
+   "n": "45",
+   "player_old": "Ruiz de Galarreta",
+   "player_new": "Ruiz de Galarreta",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-46": {
+   "to": "base-46",
+   "n": "46",
+   "player_old": "Jauregizar",
+   "player_new": "Jauregizar",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-47": {
+   "to": "base-47",
+   "n": "47",
+   "player_old": "Rego",
+   "player_new": "Rego",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-48": {
+   "to": "base-48",
+   "n": "48",
+   "player_old": "Sancet",
+   "player_new": "Sancet",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-56": {
+   "to": "base-56",
+   "n": "56",
+   "player_old": "Oblak",
+   "player_new": "Oblak",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-57": {
+   "to": "base-57",
+   "n": "57",
+   "player_old": "Musso",
+   "player_new": "Musso",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-58": {
+   "to": "base-58",
+   "n": "58",
+   "player_old": "Marcos Llorente",
+   "player_new": "Marcos Llorente",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-59": {
+   "to": "base-59",
+   "n": "59",
+   "player_old": "Le Normand",
+   "player_new": "Le Normand",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-60": {
+   "to": "base-60",
+   "n": "60",
+   "player_old": "Pubill",
+   "player_new": "Pubill",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-61": {
+   "to": "base-61",
+   "n": "61",
+   "player_old": "Giménez",
+   "player_new": "Giménez",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-62": {
+   "to": "base-62",
+   "n": "62",
+   "player_old": "Hancko",
+   "player_new": "Hancko",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-63": {
+   "to": "base-63",
+   "n": "63",
+   "player_old": "Ruggeri",
+   "player_new": "Ruggeri",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-64": {
+   "to": "base-64",
+   "n": "64",
+   "player_old": "Koke",
+   "player_new": "Koke",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-65": {
+   "to": "base-65",
+   "n": "65",
+   "player_old": "Barrios",
+   "player_new": "Barrios",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-66": {
+   "to": "base-66",
+   "n": "66",
+   "player_old": "Johnny Cardoso",
+   "player_new": "Johnny Cardoso",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-68": {
+   "to": "base-68",
+   "n": "68",
+   "player_old": "Almada",
+   "player_new": "Almada",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-69": {
+   "to": "base-69",
+   "n": "69",
+   "player_old": "Giuliano",
+   "player_new": "Giuliano",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-70": {
+   "to": "base-70",
+   "n": "70",
+   "player_old": "Lookman",
+   "player_new": "Lookman",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-71": {
+   "to": "base-71",
+   "n": "71",
+   "player_old": "Julián Álvarez",
+   "player_new": "Julián Alvarez",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-74": {
+   "to": "base-74",
+   "n": "74",
+   "player_old": "Joan García",
+   "player_new": "Joan García",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-75": {
+   "to": "base-75",
+   "n": "75",
+   "player_old": "Szczesny",
+   "player_new": "Szczesny",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-76": {
+   "to": "base-76",
+   "n": "76",
+   "player_old": "Koundé",
+   "player_new": "Koundé",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-77": {
+   "to": "base-77",
+   "n": "77",
+   "player_old": "Gerard Martín",
+   "player_new": "Gerard Martín",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-78": {
+   "to": "base-78",
+   "n": "78",
+   "player_old": "Cubarsí",
+   "player_new": "Cubarsí",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-79": {
+   "to": "base-79",
+   "n": "79",
+   "player_old": "Eric García",
+   "player_new": "Eric García",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-80": {
+   "to": "base-80",
+   "n": "80",
+   "player_old": "Araújo",
+   "player_new": "Araújo",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-81": {
+   "to": "base-81",
+   "n": "81",
+   "player_old": "Balde",
+   "player_new": "Balde",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-82": {
+   "to": "base-82",
+   "n": "82",
+   "player_old": "De Jong",
+   "player_new": "De Jong",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-83": {
+   "to": "base-83",
+   "n": "83",
+   "player_old": "Marc Bernal",
+   "player_new": "Marc Bernal",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-84": {
+   "to": "base-84",
+   "n": "84",
+   "player_old": "Gavi",
+   "player_new": "Gavi",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-85": {
+   "to": "base-85",
+   "n": "85",
+   "player_old": "Pedri",
+   "player_new": "Pedri",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-86": {
+   "to": "base-86",
+   "n": "86",
+   "player_old": "Fermín",
+   "player_new": "Fermín",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-88": {
+   "to": "base-88",
+   "n": "88",
+   "player_old": "Raphinha",
+   "player_new": "Raphinha",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-89": {
+   "to": "base-89",
+   "n": "89",
+   "player_old": "Lamine Yamal",
+   "player_new": "Lamine Yamal",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-90": {
+   "to": "base-90",
+   "n": "90",
+   "player_old": "Ferran Torres",
+   "player_new": "Ferran Torres",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-218": {
+   "to": "base-218",
+   "n": "218",
+   "player_old": "Courtois",
+   "player_new": "Courtois",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-219": {
+   "to": "base-219",
+   "n": "219",
+   "player_old": "Lunin",
+   "player_new": "Lunin",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-220": {
+   "to": "base-220",
+   "n": "220",
+   "player_old": "Trent",
+   "player_new": "Trent",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-221": {
+   "to": "base-221",
+   "n": "221",
+   "player_old": "Militão",
+   "player_new": "Militao",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-222": {
+   "to": "base-222",
+   "n": "222",
+   "player_old": "Huijsen",
+   "player_new": "Huijsen",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-223": {
+   "to": "base-223",
+   "n": "223",
+   "player_old": "Rüdiger",
+   "player_new": "Rüdiger",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-224": {
+   "to": "base-224",
+   "n": "224",
+   "player_old": "Carreras",
+   "player_new": "Carreras",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-225": {
+   "to": "base-225",
+   "n": "225",
+   "player_old": "Tchouaméni",
+   "player_new": "Tchouaméni",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-226": {
+   "to": "base-226",
+   "n": "226",
+   "player_old": "Fede Valverde",
+   "player_new": "Fede Valverde",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-227": {
+   "to": "base-227",
+   "n": "227",
+   "player_old": "Camavinga",
+   "player_new": "Camavinga",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-228": {
+   "to": "base-228",
+   "n": "228",
+   "player_old": "Bellingham",
+   "player_new": "Bellingham",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-229": {
+   "to": "base-229",
+   "n": "229",
+   "player_old": "Güler",
+   "player_new": "Güler",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-230": {
+   "to": "base-230",
+   "n": "230",
+   "player_old": "Brahim Díaz",
+   "player_new": "Brahim Díaz",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-231": {
+   "to": "base-231",
+   "n": "231",
+   "player_old": "Rodrygo",
+   "player_new": "Rodrygo",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-232": {
+   "to": "base-232",
+   "n": "232",
+   "player_old": "Mbappé",
+   "player_new": "Mbappé",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-233": {
+   "to": "base-233",
+   "n": "233",
+   "player_old": "Gonzalo",
+   "player_new": "Gonzalo",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-234": {
+   "to": "base-234",
+   "n": "234",
+   "player_old": "Vinícius",
+   "player_new": "Vinícius",
+   "section_old": "Base",
+   "section_new": "Base"
+  },
+  "megacracks-2627-379": {
+   "to": "en-379",
+   "n": "379",
+   "player_old": "Abde",
+   "player_new": "Abde",
+   "section_old": "Enjoy",
+   "section_new": "Enjoy"
+  },
+  "megacracks-2627-379P": {
+   "to": "enp-379",
+   "n": "379P",
+   "player_old": "Abde",
+   "player_new": "Abde",
+   "section_old": "Enjoy Power",
+   "section_new": "Enjoy Power"
+  },
+  "megacracks-2627-380": {
+   "to": "en-380",
+   "n": "380",
+   "player_old": "Brahim Díaz",
+   "player_new": "Brahim Diaz",
+   "section_old": "Enjoy",
+   "section_new": "Enjoy"
+  },
+  "megacracks-2627-380P": {
+   "to": "enp-380",
+   "n": "380P",
+   "player_old": "Brahim Díaz",
+   "player_new": "Brahim Diaz",
+   "section_old": "Enjoy Power",
+   "section_new": "Enjoy Power"
+  },
+  "megacracks-2627-381": {
+   "to": "en-381",
+   "n": "381",
+   "player_old": "Dani Olmo",
+   "player_new": "Dani Olmo",
+   "section_old": "Enjoy",
+   "section_new": "Enjoy"
+  },
+  "megacracks-2627-381P": {
+   "to": "enp-381",
+   "n": "381P",
+   "player_old": "Dani Olmo",
+   "player_new": "Dani Olmo",
+   "section_old": "Enjoy Power",
+   "section_new": "Enjoy Power"
+  },
+  "megacracks-2627-382": {
+   "to": "en-382",
+   "n": "382",
+   "player_old": "Dolan",
+   "player_new": "Dolan",
+   "section_old": "Enjoy",
+   "section_new": "Enjoy"
+  },
+  "megacracks-2627-382P": {
+   "to": "enp-382",
+   "n": "382P",
+   "player_old": "Dolan",
+   "player_new": "Dolan",
+   "section_old": "Enjoy Power",
+   "section_new": "Enjoy Power"
+  },
+  "megacracks-2627-383": {
+   "to": "en-383",
+   "n": "383",
+   "player_old": "Íñigo Vicente",
+   "player_new": "Iñigo Vicente",
+   "section_old": "Enjoy",
+   "section_new": "Enjoy"
+  },
+  "megacracks-2627-383P": {
+   "to": "enp-383",
+   "n": "383P",
+   "player_old": "Íñigo Vicente",
+   "player_new": "Iñigo Vicente",
+   "section_old": "Enjoy Power",
+   "section_new": "Enjoy Power"
+  },
+  "megacracks-2627-384": {
+   "to": "en-384",
+   "n": "384",
+   "player_old": "Kubo",
+   "player_new": "Kubo",
+   "section_old": "Enjoy",
+   "section_new": "Enjoy"
+  },
+  "megacracks-2627-384P": {
+   "to": "enp-384",
+   "n": "384P",
+   "player_old": "Kubo",
+   "player_new": "Kubo",
+   "section_old": "Enjoy Power",
+   "section_new": "Enjoy Power"
+  },
+  "megacracks-2627-385": {
+   "to": "en-385",
+   "n": "385",
+   "player_old": "Lookman",
+   "player_new": "Lookman",
+   "section_old": "Enjoy",
+   "section_new": "Enjoy"
+  },
+  "megacracks-2627-385P": {
+   "to": "enp-385",
+   "n": "385P",
+   "player_old": "Lookman",
+   "player_new": "Lookman",
+   "section_old": "Enjoy Power",
+   "section_new": "Enjoy Power"
+  },
+  "megacracks-2627-386": {
+   "to": "en-386",
+   "n": "386",
+   "player_old": "Pépé",
+   "player_new": "Pépé",
+   "section_old": "Enjoy",
+   "section_new": "Enjoy"
+  },
+  "megacracks-2627-386P": {
+   "to": "enp-386",
+   "n": "386P",
+   "player_old": "Pépé",
+   "player_new": "Pépé",
+   "section_old": "Enjoy Power",
+   "section_new": "Enjoy Power"
+  },
+  "megacracks-2627-387": {
+   "to": "en-387",
+   "n": "387",
+   "player_old": "Vargas",
+   "player_new": "Vargas",
+   "section_old": "Enjoy",
+   "section_new": "Enjoy"
+  },
+  "megacracks-2627-387P": {
+   "to": "enp-387",
+   "n": "387P",
+   "player_old": "Vargas",
+   "player_new": "Vargas",
+   "section_old": "Enjoy Power",
+   "section_new": "Enjoy Power"
+  },
+  "megacracks-2627-388": {
+   "to": "vip-388",
+   "n": "388",
+   "player_old": "Antony",
+   "player_new": "Antony",
+   "section_old": "Zona VIP",
+   "section_new": "Zona VIP"
+  },
+  "megacracks-2627-389": {
+   "to": "vip-389",
+   "n": "389",
+   "player_old": "Borja Iglesias",
+   "player_new": "Borja Iglesias",
+   "section_old": "Zona VIP",
+   "section_new": "Zona VIP"
+  },
+  "megacracks-2627-390": {
+   "to": "vip-390",
+   "n": "390",
+   "player_old": "Carlos Soler",
+   "player_new": "Carlos Soler",
+   "section_old": "Zona VIP",
+   "section_new": "Zona VIP"
+  },
+  "megacracks-2627-391": {
+   "to": "vip-391",
+   "n": "391",
+   "player_old": "Cubarsí",
+   "player_new": "Cubarsi",
+   "section_old": "Zona VIP",
+   "section_new": "Zona VIP"
+  },
+  "megacracks-2627-392": {
+   "to": "vip-392",
+   "n": "392",
+   "player_old": "De Frutos",
+   "player_new": "De Frutos",
+   "section_old": "Zona VIP",
+   "section_new": "Zona VIP"
+  },
+  "megacracks-2627-393": {
+   "to": "vip-393",
+   "n": "393",
+   "player_old": "Eric García",
+   "player_new": "Eric García",
+   "section_old": "Zona VIP",
+   "section_new": "Zona VIP"
+  },
+  "megacracks-2627-394": {
+   "to": "vip-394",
+   "n": "394",
+   "player_old": "Gavi",
+   "player_new": "Gavi",
+   "section_old": "Zona VIP",
+   "section_new": "Zona VIP"
+  },
+  "megacracks-2627-395": {
+   "to": "vip-395",
+   "n": "395",
+   "player_old": "Guedes",
+   "player_new": "Guedes",
+   "section_old": "Zona VIP",
+   "section_new": "Zona VIP"
+  }
+ }
+}

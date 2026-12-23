@@ -1,0 +1,113 @@
+id,nombre,temporada,tipo,cartas_antes,pendientes_antes,total_antes,cartas_despues,pendientes_despues,total_despues,total_fragmento_apk,card_count_despues
+panini-adrenalyn-laliga-2021,Panini Adrenalyn XL LaLiga 2020/21,2020/21,existente,598,0,598,598,85,683,683,598
+panini-megacracks-2021,Panini Megacracks LaLiga 2020/21,2020/21,existente,533,0,533,533,47,580,580,533
+panini-megacracks-2122,Panini Megacracks LaLiga 2021/22,2021/22,existente,549,0,549,549,54,603,603,549
+panini-megacracks-2223,Panini Megacracks LaLiga 2022/23,2022/23,existente,656,0,656,643,152,795,795,643
+panini-megacracks-2324,Panini Megacracks LaLiga 2023/24,2023/24,existente,689,0,689,677,165,842,842,677
+panini-megacracks-2425,Panini Megacracks LaLiga 2024/25,2024/25,existente,692,0,692,675,181,856,856,675
+panini-megacracks-2526,Panini Megacracks LaLiga 2025/26,2025/26,existente,406,0,406,692,0,692,692,692
+panini-megacracks-2627,Panini Megacracks LaLiga 2026/27,2026/27,existente,422,0,422,716,422,1138,1138,716
+pokemon-mega-evolution-2025,Pokémon TCG: Megaevolución,2025,existente,0,0,0,188,0,188,188,188
+pokemon-mega-evolution-perfect-balance-2026,JCC Pokémon: Megaevolución-Equilibrio Perfecto,2026,existente,0,0,0,124,0,124,124,124
+pokemon-mega-evolution-pitch-black-2026,JCC Pokémon: Megaevolución-Oscuridad Absoluta,2026,existente,0,0,0,120,0,120,120,120
+pokemon-sv-151-2023,Pokémon TCG: 151,2023,existente,0,0,0,207,0,207,207,207
+pokemon-sv-black-bolt-2025,Pokémon TCG: Rayo Negro,2025,existente,0,0,0,172,0,172,172,172
+pokemon-sv-destined-rivals-2025,Pokémon TCG: Rivales Predestinados,2025,existente,0,0,0,244,0,244,244,244
+pokemon-sv-journey-together-2025,Pokémon TCG: Viaje en Compañía,2025,existente,0,0,0,190,0,190,190,190
+pokemon-sv-obsidian-flames-2023,Pokémon TCG: Llamas Obsidianas,2023,existente,0,0,0,230,0,230,230,230
+pokemon-sv-paldean-fates-2024,Pokémon TCG: Destinos de Paldea,2024,existente,0,0,0,245,0,245,245,245
+pokemon-sv-prismatic-2025,Pokémon TCG: Evoluciones Prismáticas,2025,existente,0,0,0,180,0,180,180,180
+pokemon-sv-temporal-forces-2024,Pokémon TCG: Fuerzas Temporales,2024,existente,0,0,0,218,0,218,218,218
+pokemon-sv-white-flare-2025,Pokémon TCG: Fulgor Blanco,2025,existente,0,0,0,173,0,173,173,173
+pokemon-tcgdex-2022swsh,Pokémon TCG · Colección de McDonald's 2022,2022,nueva,0,0,0,15,0,15,15,15
+pokemon-tcgdex-2023sv,Pokémon TCG · Colección de McDonald's 2023,2023,nueva,0,0,0,15,0,15,15,15
+pokemon-tcgdex-2024sv,Pokémon TCG · Colección de McDonald's 2024,2024,nueva,0,0,0,15,0,15,15,15
+pokemon-tcgdex-30th,Pokémon TCG · Celebración 30.º Aniversario,2026,nueva,0,0,0,158,0,158,158,158
+pokemon-tcgdex-30th-c,Pokémon TCG · Colección Clásica del 30.º Aniversario,2026,nueva,0,0,0,30,0,30,30,30
+pokemon-tcgdex-bw1,Pokémon TCG · Negro y Blanco,2011,nueva,0,0,0,115,0,115,115,115
+pokemon-tcgdex-bw2,Pokémon TCG · Fuerzas Emergentes,2011,nueva,0,0,0,98,0,98,98,98
+pokemon-tcgdex-bw3,Pokémon TCG · Nobles Victorias,2011,nueva,0,0,0,102,0,102,102,102
+pokemon-tcgdex-bw4,Pokémon TCG · Próximos Destinos,2012,nueva,0,0,0,103,0,103,103,103
+pokemon-tcgdex-bw5,Pokémon TCG · Oscuros Exploradores,2012,nueva,0,0,0,111,0,111,111,111
+pokemon-tcgdex-bw6,Pokémon TCG · Dragones Majestuosos,2012,nueva,0,0,0,128,0,128,128,128
+pokemon-tcgdex-bw7,Pokémon TCG · Fronteras Cruzadas,2012,nueva,0,0,0,153,0,153,153,153
+pokemon-tcgdex-bw8,Pokémon TCG · Tormenta Plasma,2013,nueva,0,0,0,138,0,138,138,138
+pokemon-tcgdex-bw9,Pokémon TCG · Glaciación Plasma,2013,nueva,0,0,0,122,0,122,122,122
+pokemon-tcgdex-cel25,Pokémon TCG · Celebraciones,2021,nueva,0,0,0,25,0,25,25,25
+pokemon-tcgdex-det1,Pokémon TCG · Detective Pikachu,2019,nueva,0,0,0,18,0,18,18,18
+pokemon-tcgdex-me02,Pokémon TCG · Fuegos Fantasmales,2025,nueva,0,0,0,130,0,130,130,130
+pokemon-tcgdex-me02-5,Pokémon TCG · Héroes Ascendentes,2026,nueva,0,0,0,295,0,295,295,295
+pokemon-tcgdex-me04,Pokémon TCG · Caos Creciente,2026,nueva,0,0,0,122,0,122,122,122
+pokemon-tcgdex-mee,Pokémon TCG · Megaevolución Energía,2025,nueva,0,0,0,8,0,8,8,8
+pokemon-tcgdex-mep,Pokémon TCG · MEP Black Star Promos,2025,nueva,0,0,0,88,0,88,88,88
+pokemon-tcgdex-sm1,Pokémon TCG · Sol y Luna,2017,nueva,0,0,0,163,0,163,163,163
+pokemon-tcgdex-sm10,Pokémon TCG · Vínculos Indestructibles,2019,nueva,0,0,0,234,0,234,234,234
+pokemon-tcgdex-sm11,Pokémon TCG · Mentes Unidas,2019,nueva,0,0,0,258,0,258,258,258
+pokemon-tcgdex-sm12,Pokémon TCG · Eclipse Cósmico,2019,nueva,0,0,0,271,0,271,271,271
+pokemon-tcgdex-sm2,Pokémon TCG · Albor de Guadianes,2017,nueva,0,0,0,169,0,169,169,169
+pokemon-tcgdex-sm3,Pokémon TCG · Sombras Ardientes,2017,nueva,0,0,0,169,0,169,169,169
+pokemon-tcgdex-sm3-5,Pokémon TCG · Leyendas Luminosas,2017,nueva,0,0,0,78,0,78,78,78
+pokemon-tcgdex-sm4,Pokémon TCG · Invasión Carmesí,2017,nueva,0,0,0,124,0,124,124,124
+pokemon-tcgdex-sm5,Pokémon TCG · Ultraprisma,2018,nueva,0,0,0,173,0,173,173,173
+pokemon-tcgdex-sm6,Pokémon TCG · Luz Prohibida,2018,nueva,0,0,0,146,0,146,146,146
+pokemon-tcgdex-sm7,Pokémon TCG · Tormenta Celestial,2018,nueva,0,0,0,183,0,183,183,183
+pokemon-tcgdex-sm7-5,Pokémon TCG · Majestad De Dragones,2018,nueva,0,0,0,78,0,78,78,78
+pokemon-tcgdex-sm8,Pokémon TCG · Truenos Perdidos,2018,nueva,0,0,0,236,0,236,236,236
+pokemon-tcgdex-sm9,Pokémon TCG · Union de Aliados,2019,nueva,0,0,0,196,0,196,196,196
+pokemon-tcgdex-smp,Pokémon TCG · SL Cartas de promoción,2017,nueva,0,0,0,240,0,240,240,240
+pokemon-tcgdex-sv01,Pokémon TCG · Escarlata y Púrpura,2023,nueva,0,0,0,258,0,258,258,258
+pokemon-tcgdex-sv02,Pokémon TCG · Evoluciones en Paldea,2023,nueva,0,0,0,279,0,279,279,279
+pokemon-tcgdex-sv04,Pokémon TCG · Brecha Paradójica,2023,nueva,0,0,0,266,0,266,266,266
+pokemon-tcgdex-sv06,Pokémon TCG · Mascarada Crepuscular,2024,nueva,0,0,0,226,0,226,226,226
+pokemon-tcgdex-sv06-5,Pokémon TCG · Fabula Sombría,2024,nueva,0,0,0,99,0,99,99,99
+pokemon-tcgdex-sv07,Pokémon TCG · Corona Astral,2024,nueva,0,0,0,175,0,175,175,175
+pokemon-tcgdex-sv08,Pokémon TCG · Chispas Fulgurantes,2024,nueva,0,0,0,252,0,252,252,252
+pokemon-tcgdex-sve,Pokémon TCG · Escarlata y Púrpura Energía,2023,nueva,0,0,0,24,0,24,24,24
+pokemon-tcgdex-svp,Pokémon TCG · SVP Black Star Promos,2023,nueva,0,0,0,216,0,216,216,216
+pokemon-tcgdex-swsh1,Pokémon TCG · Espada y Escudo,2020,nueva,0,0,0,216,0,216,216,216
+pokemon-tcgdex-swsh10,Pokémon TCG · Resplandor Astral,2022,nueva,0,0,0,216,0,216,216,216
+pokemon-tcgdex-swsh10-5,Pokémon TCG · Pokémon GO,2022,nueva,0,0,0,88,0,88,88,88
+pokemon-tcgdex-swsh10tg,Pokémon TCG · Resplandor Astral Galería de Entrenador,2022,nueva,0,0,0,30,0,30,30,30
+pokemon-tcgdex-swsh11,Pokémon TCG · Origen Perdido,2022,nueva,0,0,0,217,0,217,217,217
+pokemon-tcgdex-swsh11tg,Pokémon TCG · Origen Perdido Galería de Entrenador,2022,nueva,0,0,0,30,0,30,30,30
+pokemon-tcgdex-swsh12,Pokémon TCG · Tempestad Plateada,2022,nueva,0,0,0,215,0,215,215,215
+pokemon-tcgdex-swsh12-5,Pokémon TCG · Cenit Supremo,2023,nueva,0,0,0,160,0,160,160,160
+pokemon-tcgdex-swsh12-5gg,Pokémon TCG · Cenit Supremo Galería de Galar,2023,nueva,0,0,0,70,0,70,70,70
+pokemon-tcgdex-swsh12tg,Pokémon TCG · Tempestad Plateada Galería de Entrenador,2022,nueva,0,0,0,30,0,30,30,30
+pokemon-tcgdex-swsh2,Pokémon TCG · Choque Rebelde,2020,nueva,0,0,0,209,0,209,209,209
+pokemon-tcgdex-swsh3,Pokémon TCG · Oscuridad Incandescente,2020,nueva,0,0,0,201,0,201,201,201
+pokemon-tcgdex-swsh3-5,Pokémon TCG · Camino de Campeones,2020,nueva,0,0,0,80,0,80,80,80
+pokemon-tcgdex-swsh4,Pokémon TCG · Voltaje Vívido,2020,nueva,0,0,0,203,0,203,203,203
+pokemon-tcgdex-swsh4-5,Pokémon TCG · Destinos Brillantes,2021,nueva,0,0,0,73,0,73,73,73
+pokemon-tcgdex-swsh4-5sv,Pokémon TCG · Destinos Brillantes Tesoro Brillante,2021,nueva,0,0,0,122,0,122,122,122
+pokemon-tcgdex-swsh5,Pokémon TCG · Estilos de Combate,2021,nueva,0,0,0,183,0,183,183,183
+pokemon-tcgdex-swsh6,Pokémon TCG · Reinado Escalofriante,2021,nueva,0,0,0,233,0,233,233,233
+pokemon-tcgdex-swsh7,Pokémon TCG · Cielos Evolutivos,2021,nueva,0,0,0,237,0,237,237,237
+pokemon-tcgdex-swsh8,Pokémon TCG · Golpe Fusión,2021,nueva,0,0,0,284,0,284,284,284
+pokemon-tcgdex-swsh9,Pokémon TCG · Astros Brillantes,2022,nueva,0,0,0,186,0,186,186,186
+pokemon-tcgdex-swsh9tg,Pokémon TCG · Astros Brillantes Galería de Entrenador,2022,nueva,0,0,0,30,0,30,30,30
+pokemon-tcgdex-swshp,Pokémon TCG · Cartas de promoción ESES,2019,nueva,0,0,0,301,0,301,301,301
+pokemon-tcgdex-tk-bw-e,Pokémon TCG · Kit de Entrenador BW (Excadrill),2011,nueva,0,0,0,30,0,30,30,30
+pokemon-tcgdex-tk-bw-z,Pokémon TCG · Kit de Entrenador XY (Pikachu Enmascarada),2011,nueva,0,0,0,30,0,30,30,30
+pokemon-tcgdex-tk-sm-l,Pokémon TCG · Kit de Entrenador Sol y Luna (Lycanroc),2017,nueva,0,0,0,18,0,18,18,18
+pokemon-tcgdex-tk-sm-r,Pokémon TCG · Kit de Entrenador Sol y Luna (Raichu de Alola),2017,nueva,0,0,0,19,0,19,19,19
+pokemon-tcgdex-tk-xy-b,Pokémon TCG · Kit de Entrenador XY (Bisharp),2014,nueva,0,0,0,30,0,30,30,30
+pokemon-tcgdex-tk-xy-latia,Pokémon TCG · Kit de Entrenador XY (Latias),2015,nueva,0,0,0,30,0,30,30,30
+pokemon-tcgdex-tk-xy-latio,Pokémon TCG · Kit de Entrenador XY (Latios),2015,nueva,0,0,0,30,0,30,30,30
+pokemon-tcgdex-tk-xy-n,Pokémon TCG · Kit de Entrenador XY (Noivern),2014,nueva,0,0,0,30,0,30,30,30
+pokemon-tcgdex-tk-xy-p,Pokémon TCG · Kit de Entrenador XY (Pikachu Enmascarada),2016,nueva,0,0,0,30,0,30,30,30
+pokemon-tcgdex-tk-xy-su,Pokémon TCG · Kit de Entrenador XY (Suicune),2016,nueva,0,0,0,30,0,30,30,30
+pokemon-tcgdex-tk-xy-sy,Pokémon TCG · Kit de Entrenador XY (Pikachu Enmascarada),2014,nueva,0,0,0,30,0,30,30,30
+pokemon-tcgdex-tk-xy-w,Pokémon TCG · Kit de Entrenador XY (Wigglytuff),2014,nueva,0,0,0,30,0,30,30,30
+pokemon-tcgdex-xy1,Pokémon TCG · XY,2014,nueva,0,0,0,146,0,146,146,146
+pokemon-tcgdex-xy10,Pokémon TCG · Destinos Enfrentados,2016,nueva,0,0,0,129,0,129,129,129
+pokemon-tcgdex-xy11,Pokémon TCG · Asedio de Vapor,2016,nueva,0,0,0,116,0,116,116,116
+pokemon-tcgdex-xy12,Pokémon TCG · Evoluciones,2016,nueva,0,0,0,113,0,113,113,113
+pokemon-tcgdex-xy2,Pokémon TCG · Destellos de Fuego,2014,nueva,0,0,0,110,0,110,110,110
+pokemon-tcgdex-xy3,Pokémon TCG · Puños Furiosos,2014,nueva,0,0,0,114,0,114,114,114
+pokemon-tcgdex-xy4,Pokémon TCG · Fuerzas Fantasmales,2014,nueva,0,0,0,124,0,124,124,124
+pokemon-tcgdex-xy5,Pokémon TCG · Duelos Primigenios,2015,nueva,0,0,0,164,0,164,164,164
+pokemon-tcgdex-xy6,Pokémon TCG · Cielos Rugientes,2015,nueva,0,0,0,112,0,112,112,112
+pokemon-tcgdex-xy7,Pokémon TCG · Antiguos Orígenes,2015,nueva,0,0,0,101,0,101,101,101
+pokemon-tcgdex-xy8,Pokémon TCG · Turbo Impulso,2015,nueva,0,0,0,165,0,165,165,165
+pokemon-tcgdex-xy9,Pokémon TCG · TURBOLímite,2016,nueva,0,0,0,126,0,126,126,126
