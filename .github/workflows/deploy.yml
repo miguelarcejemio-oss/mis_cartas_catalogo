@@ -73,6 +73,7 @@ jobs:
             --previous "$RUNNER_TEMP/gate/catalogo.publicado.json" \
             --reference-info "$RUNNER_TEMP/gate/referencia.json" \
             --candidate catalogo.json \
+            --identity-manifest reference/identity-manifest.json.gz \
             --build-site "$RUNNER_TEMP/gate/site-candidato" \
             --report "$RUNNER_TEMP/gate/informe.json"
 

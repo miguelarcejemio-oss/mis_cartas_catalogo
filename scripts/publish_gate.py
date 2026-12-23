@@ -43,11 +43,13 @@ try:
     from .catalog_integrity import HARD, SOFT, analyze
     from .catalog_stability import admission_problems, compare, renamed_with_alias
     from .build_app_index import shard_problem
+    from .identity_manifest import check as manifest_check, load_manifest
 except ImportError:  # ejecución directa: python scripts/publish_gate.py
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
     from scripts.catalog_integrity import HARD, SOFT, analyze
     from scripts.catalog_stability import admission_problems, compare, renamed_with_alias
     from scripts.build_app_index import shard_problem
+    from scripts.identity_manifest import check as manifest_check, load_manifest
 
 ROOT = Path(__file__).resolve().parents[1]
 SHARD_FILE = re.compile(r'^checklists/([a-z0-9_-]+)-([a-f0-9]{16})\.json$')
@@ -265,11 +267,19 @@ def validate_index_and_checklists(site, report, seed_path=None, require_index=Tr
         except ValueError:
             bad.append((cid, 'checklist_ilegible')); continue
         problem = shard_problem(full)
+        if problem == 'sin_cartas' and full.get('pendingCards'):
+            # Fragmento solo de pendientes ya empaquetado en las APK: la app lo acepta (cards ∪ pendingCards no
+            # vacío: public-catalog.js / checklist-store.js). Se valida con las mismas reglas sobre sus filas.
+            problem = shard_problem({**full, 'cards': list(full['pendingCards']), 'pendingCards': []})
+            pending_only = True
+        else:
+            pending_only = False
         if full.get('id') != cid:
             bad.append((cid, 'checklist_de_otra_coleccion'))
         elif problem:
             bad.append((cid, problem))
-        elif len(full['cards']) != int(entry.get('card_count') or -1):
+        elif len(full['cards']) != int(entry.get('card_count') or -1) and not (
+                pending_only and int(entry.get('card_count') or 0) in (0, len(full['pendingCards']))):
             bad.append((cid, 'card_count_no_coincide'))
     if bad:
         report.block('indice_o_checklists_invalidos', bad[:20] if len(bad) <= 20 else bad[:20] + [f'… {len(bad)} en total'])
@@ -291,8 +301,27 @@ def build_candidate_site(root, destination):
     return build(Path(root), Path(destination))
 
 
+def check_identity_manifest(candidate, manifest_path, report):
+    """Nivel 0: el candidato debe contener TODA identidad publicada (catálogo anterior + fragmentos de las APK).
+
+    Es independiente de `--previous`: si lo «publicado» fuera una versión antigua o incompleta (p. ej. un
+    catalogo.json por detrás de los fragmentos), `compare` no vería ninguna pérdida pero una actualización
+    seguiría siendo rechazada por la app. Aquí no hay excepciones: perder un id equivale a perder marcas.
+    """
+    try:
+        problems = manifest_check(load_manifest(manifest_path), candidate)
+    except (OSError, ValueError, KeyError) as exc:
+        report.not_compared.append(f'manifiesto de identidades no disponible ({manifest_path}): {exc}. '
+                                   'No se asume que la comparación pasó.')
+        return
+    for key, detail in problems.items():
+        short = detail if isinstance(detail, list) else {c: (v[:5] if isinstance(v, list) else list(v)[:5]) for c, v in list(detail.items())[:20]}
+        report.block('identidades_publicadas_perdidas_' + key, short)
+    report.notes.append('manifiesto de identidades: comprobadas las identidades publicadas (cartas, pendientes y variantes)')
+
+
 def evaluate(previous_path, candidate_path, site=None, root=ROOT, exceptions_path=None, block_on_admission=False,
-             allow_missing_index=False):
+             allow_missing_index=False, identity_manifest=None):
     report = Report()
     try:
         previous = load_json(previous_path)
@@ -309,6 +338,8 @@ def evaluate(previous_path, candidate_path, site=None, root=ROOT, exceptions_pat
         return report
     for code, ids in app_contract_problems(candidate).items():
         report.block(code, ids[:20] if len(ids) <= 20 else ids[:20] + [f'… {len(ids)} en total'])
+    if identity_manifest:  # explícito: lo pasa el workflow de despliegue (deploy.yml)
+        check_identity_manifest(candidate, identity_manifest, report)
     if previous is not None:
         try:
             check_catalogs(previous, candidate, report, load_exceptions(exceptions_path), block_on_admission)
@@ -345,6 +376,7 @@ def main(argv=None):
     ap.add_argument('--allow-missing-index', action='store_true', help='solo entornos mínimos de prueba; en producción NO usar')
     ap.add_argument('--reference-info', help='referencia.json de published_reference.py (se incorpora al informe)')
     ap.add_argument('--expect-catalog-sha256'); ap.add_argument('--expect-index-sha256')
+    ap.add_argument('--identity-manifest', help='manifiesto de identidades publicadas (el workflow de despliegue pasa reference/identity-manifest.json.gz; si se indica y no se puede leer, bloquea)')
     ap.add_argument('--root', default=str(ROOT), help='raíz del repositorio (semilla del índice); solo pruebas')
     args = ap.parse_args(argv)
     root = Path(args.root)
@@ -372,7 +404,7 @@ def main(argv=None):
             except Exception as exc:  # build_site rechaza catálogos inválidos (ValueError) o falla al leer
                 build_error = f'{type(exc).__name__}: {exc}'
         report = evaluate(args.previous, args.candidate, site, root, args.exceptions, args.block_on_admission,
-                          args.allow_missing_index)
+                          args.allow_missing_index, args.identity_manifest)
         if build_error:
             report.block('build_site_rechaza_el_candidato', build_error)
         if args.reference_info and Path(args.reference_info).exists():
