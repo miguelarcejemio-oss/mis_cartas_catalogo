@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "descripcion": "Correcciones de texto aprobadas por el propietario el 2026-12-23. Nunca cambian identificadores, numeración ni número de cartas.",
+  "correcciones": [
+    {"coleccion": "panini-megacracks-2526", "carta": "panini-megacracks-2526-314bis", "campo": "player", "de": "Ahien Muñoz", "a": "Aihen Muñoz",
+     "evidencia": "PDF oficial Panini Megacracks 2025/26 (3.ª ed.): 314 BIS Aihen Muñoz, Real Sociedad"},
+    {"coleccion": "panini-megacracks-2021", "carta": "panini-megacracks-2021-56e6ede2d68ea3b3d859", "campo": "player", "de": "Ahien Muñoz", "a": "Aihen Muñoz",
+     "evidencia": "Mismo jugador y equipo (Real Sociedad); misma errata de transposición. Sin checklist oficial abierta para 2020/21"}
+  ]
+}

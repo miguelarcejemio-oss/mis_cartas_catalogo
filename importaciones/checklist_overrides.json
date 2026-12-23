@@ -1,0 +1,23 @@
+{
+ "overrides": {
+  "panini-megacracks-2021": {
+   "checklistVersion": 2,
+   "corrections": [
+    "panini-megacracks-2021-56e6ede2d68ea3b3d859:player"
+   ],
+   "public_checklist_file": "checklists/panini-megacracks-2021-3040f1e2750ec083.json",
+   "public_checklist_sha256": "3040f1e2750ec083a9d32381c2bb41e709ecc691eb3594dfb4ecbd0318e7e9cd",
+   "supersedes": "checklists/panini-megacracks-2021-6df85d2486d458b9.json"
+  },
+  "panini-megacracks-2526": {
+   "checklistVersion": 21,
+   "corrections": [
+    "panini-megacracks-2526-314bis:player"
+   ],
+   "public_checklist_file": "checklists/panini-megacracks-2526-5ab9cd385128e9de.json",
+   "public_checklist_sha256": "5ab9cd385128e9de526ac9d96ef003c40db0892ef829fde69361418266ac2dcc",
+   "supersedes": "checklists/panini-megacracks-2526-650be3292489fdd7.json"
+  }
+ },
+ "schema": 1
+}

@@ -47,7 +47,10 @@ class BuiltSiteConservationTests(unittest.TestCase):
         built = {c['id']: c for c in self.index['collections']}
         changed = [c['id'] for c in SEED['collections']
                    if c.get('public_checklist_sha256') != built[c['id']].get('public_checklist_sha256')]
-        self.assertEqual(sorted(changed), ['panini-dragon-ball-daima-tcg', 'panini-fifa-wc-2026-adrenalyn'])
+        approved = json.loads((ROOT / 'importaciones' / 'checklist_overrides.json').read_text(encoding='utf-8'))['overrides']
+        # Solo cambian las ediciones en línea y las correcciones de texto aprobadas (nuevo hash, mismos ids).
+        self.assertEqual(sorted(changed), sorted(['panini-dragon-ball-daima-tcg', 'panini-fifa-wc-2026-adrenalyn', *approved]))
+        self.assertEqual(sorted(approved), ['panini-megacracks-2021', 'panini-megacracks-2526'])
 
     def test_each_fragment_has_valid_structure_size_and_no_duplicates(self):
         names, problems = [], []

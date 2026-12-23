@@ -93584,7 +93584,7 @@
         {
           "n": "259bis",
           "original_identifier": "259bis",
-          "player": "Ahien Muñoz",
+          "player": "Aihen Muñoz",
           "section": "Real Sociedad",
           "team": "Real Sociedad",
           "source_key": "number:259bis",
@@ -96356,7 +96356,7 @@
       ],
       "source": "Panini Megacracks 2020-2021",
       "expected_note": "533 cartas identificadas. Registros antiguos conservados por separado.",
-      "checklistVersion": 1,
+      "checklistVersion": 2,
       "checklistSourceUrl": "https://www.laststicker.com/cards/panini_liga_megacracks_2020-2021/",
       "checklist_status": "available",
       "verification": {
@@ -134117,7 +134117,7 @@
         },
         {
           "n": "314 BIS",
-          "player": "Ahien Muñoz",
+          "player": "Aihen Muñoz",
           "team": "Real Sociedad",
           "section": "Base",
           "tag": "BIS",
@@ -137014,7 +137014,7 @@
       "pending_count": 0,
       "legacy_count": 0,
       "status": "ready",
-      "checklistVersion": 20,
+      "checklistVersion": 21,
       "checklistSourceUrl": "https://www.decromosconjr.es/panini-megacracks-2025-26-listado/",
       "checklistVerified": true,
       "checklistVerifiedAt": "2026-10-19",

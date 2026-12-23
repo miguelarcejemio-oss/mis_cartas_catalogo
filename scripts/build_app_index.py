@@ -12,9 +12,26 @@ WORLD_CUP = 'panini-fifa-wc-2026-adrenalyn'
 DAIMA = 'panini-dragon-ball-daima-tcg'
 
 
-def app_index(catalog, seed):
+def apply_overrides(entries, overrides):
+    """Correcciones aprobadas sobre entradas del índice semilla (nuevo fragmento y versión; nada más)."""
+    by_id = {c['id']: c for c in entries}
+    for cid, item in (overrides or {}).get('overrides', {}).items():
+        entry = by_id.get(cid)
+        if entry is None:
+            raise ValueError('override_de_coleccion_inexistente:' + cid)
+        if entry.get('public_checklist_file') != item['supersedes']:
+            if entry.get('public_checklist_file') == item['public_checklist_file']:
+                continue  # ya aplicado
+            raise ValueError('override_no_parte_del_fragmento_esperado:' + cid)
+        entry['public_checklist_file'] = item['public_checklist_file']
+        entry['public_checklist_sha256'] = item['public_checklist_sha256']
+        entry['checklistVersion'] = item['checklistVersion']
+
+
+def app_index(catalog, seed, overrides=None):
     result = copy.deepcopy(seed)
     entries = result['collections']
+    apply_overrides(entries, overrides)
     if len({c['id'] for c in entries}) != len(entries):
         raise ValueError('duplicate_app_index_entry')
     for edition in (WORLD_CUP, DAIMA):
@@ -129,7 +146,9 @@ def build_app_index(root, destination, catalog):
     if not path.exists():
         return  # Small build/test fixtures may not include the APK snapshot.
     seed = json.loads(path.read_text(encoding='utf-8'))
-    result = app_index(catalog, seed)
+    overrides_path = root / 'importaciones/checklist_overrides.json'
+    overrides = json.loads(overrides_path.read_text(encoding='utf-8')) if overrides_path.exists() else None
+    result = app_index(catalog, seed, overrides)
     shards, skipped = new_collection_shards(catalog, seed)
     for cid, reason in skipped:
         print(f'checklist_omitido {cid}: {reason}')

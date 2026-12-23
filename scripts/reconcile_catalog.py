@@ -39,7 +39,7 @@ ROOT = Path(__file__).resolve().parents[1]
 # Campos de identidad que nunca se sobrescriben en colecciones ya existentes.
 PROTECTED = ('id', 'name', 'season', 'brand', 'category', 'country', 'cover', 'official_url', 'source')
 # Campos derivados del contenido de la lista: se toman del fragmento.
-DERIVED = ('cards', 'pendingCards', 'card_count', 'expected_note', 'checklist_status')
+DERIVED = ('cards', 'pendingCards', 'card_count', 'expected_note', 'checklist_status', 'checklistVersion')
 # Claves de fragmento que no pertenecen a una entrada de catalogo.json.
 NOT_IN_CATALOG = ('public_checklist_file', 'public_checklist_sha256', 'bundled_checklist', '_checklistStored')
 # Colecciones cuya ficha del catálogo estaba incompleta (informe de auditoría 2026-12-23).
