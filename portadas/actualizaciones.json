@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T06:07:45Z",
+  "checked_at": "2026-12-24T13:56:51Z",
   "schema_version": 4,
   "checked_sources": [
     {
@@ -28,7 +28,7 @@
       "name": "Novedades de colecciones",
       "type": "recent_collections",
       "status": "ok",
-      "fingerprint": "cab36fd11edc45717277ab88e275b6668ff6b323291b554344049d289cf0dc7b"
+      "fingerprint": "495fa310827518f853e8f2d3cf2b45852a8722bf63eaf099517342779d7adaae"
     }
   ],
   "pending_review": [],
