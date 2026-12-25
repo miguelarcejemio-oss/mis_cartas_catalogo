@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-25T13:47:29Z",
+  "checked_at": "2026-12-25T22:56:11Z",
   "schema_version": 5,
   "checked_sources": [
     {
       "name": "CromosRepes - buscador público y mapa de fichas",
       "type": "public_catalog_api",
       "status": "ok",
-      "collections_found": 816,
+      "collections_found": 1218,
       "manufacturers_found": 125,
       "sitemap_entries": 8693,
       "details_pending": 12,
@@ -14,6 +14,10 @@
         {
           "query": "todas",
           "publisher_id": 0
+        },
+        {
+          "query": "todas",
+          "publisher_id": 79
         }
       ],
       "errors": [
@@ -98,57 +102,9 @@
       "status": "reserved_for_verification"
     }
   ],
-  "new_candidates": [
-    {
-      "stable_id": "03f895cb4f552753fac320fe",
-      "identity_key": "liga 2027 28 adrenalyn xl 2028 panini",
-      "name": "Liga 2027-28 Adrenalyn XL",
-      "year": "2028",
-      "publisher": "Panini",
-      "publisher_source_id": 1,
-      "source_name": "CromosRepes - buscador público y mapa de fichas",
-      "source_url": "https://cromosrepes.com/api/public/colecciones",
-      "detail_url": "https://cromosrepes.com/coleccion/cromos/LIGA-2027-28-ADRENALYN-XL",
-      "status": "discovered",
-      "metadata_status": "verified_public_metadata",
-      "checklist_status": "not_verified",
-      "cover_status": "not_verified",
-      "collection_type_source_id": 3,
-      "cover_candidates": [],
-      "checklist_candidates": [],
-      "detail_status": "pending",
-      "last_checked": null,
-      "fingerprint": null,
-      "last_seen": "2026-12-25T13:47:29Z",
-      "first_seen": "2026-12-25T13:47:29Z"
-    }
-  ],
+  "new_candidates": [],
   "changed_candidates": [],
-  "pending_review": [
-    {
-      "stable_id": "03f895cb4f552753fac320fe",
-      "identity_key": "liga 2027 28 adrenalyn xl 2028 panini",
-      "name": "Liga 2027-28 Adrenalyn XL",
-      "year": "2028",
-      "publisher": "Panini",
-      "publisher_source_id": 1,
-      "source_name": "CromosRepes - buscador público y mapa de fichas",
-      "source_url": "https://cromosrepes.com/api/public/colecciones",
-      "detail_url": "https://cromosrepes.com/coleccion/cromos/LIGA-2027-28-ADRENALYN-XL",
-      "status": "discovered",
-      "metadata_status": "verified_public_metadata",
-      "checklist_status": "not_verified",
-      "cover_status": "not_verified",
-      "collection_type_source_id": 3,
-      "cover_candidates": [],
-      "checklist_candidates": [],
-      "detail_status": "pending",
-      "last_checked": null,
-      "fingerprint": null,
-      "last_seen": "2026-12-25T13:47:29Z",
-      "first_seen": "2026-12-25T13:47:29Z"
-    }
-  ],
+  "pending_review": [],
   "publishable": [],
   "errors": [
     {
