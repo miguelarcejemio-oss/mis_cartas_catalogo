@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-24T22:56:09Z",
+  "checked_at": "2026-12-25T06:00:58Z",
   "schema_version": 5,
   "checked_sources": [
     {
       "name": "CromosRepes - buscador público y mapa de fichas",
       "type": "public_catalog_api",
       "status": "ok",
-      "collections_found": 1108,
+      "collections_found": 934,
       "manufacturers_found": 125,
       "sitemap_entries": 8692,
       "details_pending": 12,
@@ -18,7 +18,7 @@
       ],
       "errors": [
         {
-          "url": "https://cromosrepes.com/api/public/colecciones/todas/42/0",
+          "url": "https://cromosrepes.com/api/public/colecciones/todas/55/0",
           "error": "empty_public_collection_index"
         },
         {
@@ -102,106 +102,14 @@
       "status": "reserved_for_verification"
     }
   ],
-  "new_candidates": [
-    {
-      "stable_id": "51fbcfc38a0251f89b767a70",
-      "identity_key": "one piece op 18 2026 bandai",
-      "name": "One Piece OP-18",
-      "year": "2026",
-      "publisher": "Bandai",
-      "publisher_source_id": 37,
-      "source_name": "CromosRepes - buscador público y mapa de fichas",
-      "source_url": "https://cromosrepes.com/api/public/colecciones",
-      "detail_url": "https://cromosrepes.com/coleccion/cromos/ONE-PIECE-OP-18",
-      "status": "discovered",
-      "metadata_status": "verified_public_metadata",
-      "checklist_status": "not_verified",
-      "cover_status": "not_verified",
-      "collection_type_source_id": 3,
-      "cover_candidates": [],
-      "checklist_candidates": [],
-      "detail_status": "pending",
-      "last_checked": null,
-      "fingerprint": null,
-      "last_seen": "2026-12-24T22:56:09Z",
-      "first_seen": "2026-12-24T22:56:09Z"
-    },
-    {
-      "stable_id": "c42198ebbc413448a428ea97",
-      "identity_key": "url:https://cromosrepes.com/coleccion/ficha/1994-UPPER-DECK-WORLD-CUP-CONTENDERS",
-      "name": "1994 Upper Deck World Cup Contenders",
-      "year": "",
-      "publisher": "Desconocida",
-      "source_name": "Novedades de colecciones",
-      "source_url": "https://cromosrepes.com/ranking/colecciones_nuevas",
-      "detail_url": "https://cromosrepes.com/coleccion/ficha/1994-UPPER-DECK-WORLD-CUP-CONTENDERS",
-      "status": "discovered",
-      "checklist_status": "not_verified",
-      "cover_status": "not_verified",
-      "metadata_status": "pending",
-      "discovery_priority": 1,
-      "cover_candidates": [],
-      "checklist_candidates": [],
-      "detail_status": "pending",
-      "last_checked": null,
-      "fingerprint": null,
-      "last_seen": "2026-12-24T22:56:09Z",
-      "first_seen": "2026-12-24T22:56:09Z"
-    }
-  ],
+  "new_candidates": [],
   "changed_candidates": [],
-  "pending_review": [
-    {
-      "stable_id": "51fbcfc38a0251f89b767a70",
-      "identity_key": "one piece op 18 2026 bandai",
-      "name": "One Piece OP-18",
-      "year": "2026",
-      "publisher": "Bandai",
-      "publisher_source_id": 37,
-      "source_name": "CromosRepes - buscador público y mapa de fichas",
-      "source_url": "https://cromosrepes.com/api/public/colecciones",
-      "detail_url": "https://cromosrepes.com/coleccion/cromos/ONE-PIECE-OP-18",
-      "status": "discovered",
-      "metadata_status": "verified_public_metadata",
-      "checklist_status": "not_verified",
-      "cover_status": "not_verified",
-      "collection_type_source_id": 3,
-      "cover_candidates": [],
-      "checklist_candidates": [],
-      "detail_status": "pending",
-      "last_checked": null,
-      "fingerprint": null,
-      "last_seen": "2026-12-24T22:56:09Z",
-      "first_seen": "2026-12-24T22:56:09Z"
-    },
-    {
-      "stable_id": "c42198ebbc413448a428ea97",
-      "identity_key": "url:https://cromosrepes.com/coleccion/ficha/1994-UPPER-DECK-WORLD-CUP-CONTENDERS",
-      "name": "1994 Upper Deck World Cup Contenders",
-      "year": "",
-      "publisher": "Desconocida",
-      "source_name": "Novedades de colecciones",
-      "source_url": "https://cromosrepes.com/ranking/colecciones_nuevas",
-      "detail_url": "https://cromosrepes.com/coleccion/ficha/1994-UPPER-DECK-WORLD-CUP-CONTENDERS",
-      "status": "discovered",
-      "checklist_status": "not_verified",
-      "cover_status": "not_verified",
-      "metadata_status": "pending",
-      "discovery_priority": 1,
-      "cover_candidates": [],
-      "checklist_candidates": [],
-      "detail_status": "pending",
-      "last_checked": null,
-      "fingerprint": null,
-      "last_seen": "2026-12-24T22:56:09Z",
-      "first_seen": "2026-12-24T22:56:09Z"
-    }
-  ],
+  "pending_review": [],
   "publishable": [],
   "errors": [
     {
       "source": "CromosRepes - buscador público y mapa de fichas",
-      "url": "https://cromosrepes.com/api/public/colecciones/todas/42/0",
+      "url": "https://cromosrepes.com/api/public/colecciones/todas/55/0",
       "error": "empty_public_collection_index"
     },
     {
