@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-25T22:56:11Z",
+  "checked_at": "2026-12-26T05:54:10Z",
   "schema_version": 5,
   "checked_sources": [
     {
       "name": "CromosRepes - buscador público y mapa de fichas",
       "type": "public_catalog_api",
       "status": "ok",
-      "collections_found": 1218,
+      "collections_found": 1112,
       "manufacturers_found": 125,
       "sitemap_entries": 8693,
       "details_pending": 12,
@@ -14,13 +14,13 @@
         {
           "query": "todas",
           "publisher_id": 0
-        },
-        {
-          "query": "todas",
-          "publisher_id": 79
         }
       ],
       "errors": [
+        {
+          "url": "https://cromosrepes.com/api/public/colecciones/todas/91/0",
+          "error": "empty_public_collection_index"
+        },
         {
           "url": "https://cromosrepes.com/coleccion/cromos/FANTASTIC-BEASTS-THE-SECRETS-OF-DUMBLEDORE",
           "error": "http_error: HTTP 500  (https://cromosrepes.com/api/public/coleccion/FANTASTIC-BEASTS-THE-SECRETS-OF-DUMBLEDORE)"
@@ -107,6 +107,11 @@
   "pending_review": [],
   "publishable": [],
   "errors": [
+    {
+      "source": "CromosRepes - buscador público y mapa de fichas",
+      "url": "https://cromosrepes.com/api/public/colecciones/todas/91/0",
+      "error": "empty_public_collection_index"
+    },
     {
       "source": "CromosRepes - buscador público y mapa de fichas",
       "url": "https://cromosrepes.com/coleccion/cromos/FANTASTIC-BEASTS-THE-SECRETS-OF-DUMBLEDORE",

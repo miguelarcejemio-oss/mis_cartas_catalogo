@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-25T22:58:35Z",
+  "checked_at": "2026-12-26T05:56:59Z",
   "schema_version": 4,
   "checked_sources": [
     {
       "name": "Panini España - verificación oficial",
       "type": "official_verification",
       "status": "ok",
-      "fingerprint": "179aca95d676609e1705095f40b48b79d97aa2266ed63af588eee401826072f5"
+      "fingerprint": "9f3933011be8fab866c62c9f9d6e6043db13b58418c3925e89c8b599a222170c"
     },
     {
       "name": "Topps España - verificación oficial",
