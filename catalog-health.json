@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-26T05:56:57.456905+00:00",
-  "discovery_checked_at": "2026-12-26T05:54:10Z",
-  "enrichment_checked_at": "2026-12-26T05:54:11.246982+00:00",
+  "checked_at": "2026-12-26T13:06:33.323742+00:00",
+  "discovery_checked_at": "2026-12-26T13:03:15Z",
+  "enrichment_checked_at": "2026-12-26T13:03:16.603629+00:00",
   "status": "pending_verification",
   "catalog_updated_at": "2026-12-04",
   "catalog_version": 28,
   "collections": 1119,
   "published_this_run": 0,
-  "pending_verification": 8762,
+  "pending_verification": 8763,
   "blocking_reasons": {
-    "http_error": 21,
+    "http_error": 24,
     "source_not_located": 1059,
-    "robots_unavailable": 5,
-    "identity_mismatch": 1,
-    "redirect_host": 3,
+    "redirect_host": 2,
+    "supplement_reuse_not_authorized": 1,
     "incomplete_collection": 1,
     "reuse_not_authorized": 1,
-    "ValueError": 4
+    "ValueError": 4,
+    "robots_unavailable": 3
   },
   "errors": 14,
   "existing_checks_blocked": 1081,
@@ -30,7 +30,7 @@
       "type": "public_catalog_api",
       "status": "ok",
       "coverage": "public_index_with_rotating_manufacturers_and_sitemap_backfill",
-      "collections_found": 1112
+      "collections_found": 1331
     },
     {
       "type": "catalog_index",

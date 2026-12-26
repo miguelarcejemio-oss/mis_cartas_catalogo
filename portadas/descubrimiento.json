@@ -1,24 +1,28 @@
 {
-  "checked_at": "2026-12-26T05:54:10Z",
+  "checked_at": "2026-12-26T13:03:15Z",
   "schema_version": 5,
   "checked_sources": [
     {
       "name": "CromosRepes - buscador público y mapa de fichas",
       "type": "public_catalog_api",
       "status": "ok",
-      "collections_found": 1112,
+      "collections_found": 1331,
       "manufacturers_found": 125,
-      "sitemap_entries": 8693,
+      "sitemap_entries": 8694,
       "details_pending": 12,
       "capped_queries": [
         {
           "query": "todas",
           "publisher_id": 0
+        },
+        {
+          "query": "todas",
+          "publisher_id": 100
         }
       ],
       "errors": [
         {
-          "url": "https://cromosrepes.com/api/public/colecciones/todas/91/0",
+          "url": "https://cromosrepes.com/api/public/colecciones/todas/106/0",
           "error": "empty_public_collection_index"
         },
         {
@@ -102,14 +106,110 @@
       "status": "reserved_for_verification"
     }
   ],
-  "new_candidates": [],
+  "new_candidates": [
+    {
+      "stable_id": "c6e076c35fe1bbc6e656bf9e",
+      "identity_key": "avengers doomsday kfc figuras 2026 otras",
+      "name": "Avengers Doomsday KFC figuras",
+      "year": "2026",
+      "publisher": "Otras",
+      "publisher_source_id": 100,
+      "source_name": "CromosRepes - buscador público y mapa de fichas",
+      "source_url": "https://cromosrepes.com/api/public/colecciones",
+      "detail_url": "https://cromosrepes.com/coleccion/cromos/AVENGERS-DOOMSDAY-KFC-FIGURAS",
+      "status": "discovered",
+      "metadata_status": "verified_public_metadata",
+      "checklist_status": "not_verified",
+      "cover_status": "not_verified",
+      "collection_type_source_id": 5,
+      "cover_candidates": [],
+      "checklist_candidates": [],
+      "detail_status": "pending",
+      "last_checked": null,
+      "fingerprint": null,
+      "discovery_priority": 1,
+      "last_seen": "2026-12-26T13:03:15Z",
+      "first_seen": "2026-12-26T13:03:15Z"
+    },
+    {
+      "stable_id": "f6bd0d67364aea41f0fa6b4a",
+      "identity_key": "pokemon tcg 30 aniversario chino simplificado 2026 otras",
+      "name": "Pokemon TCG 30 aniversario chino simplificado",
+      "year": "2026",
+      "publisher": "Otras",
+      "publisher_source_id": 100,
+      "source_name": "CromosRepes - buscador público y mapa de fichas",
+      "source_url": "https://cromosrepes.com/api/public/colecciones",
+      "detail_url": "https://cromosrepes.com/coleccion/cromos/POKEMON-TCG-30-ANIVERSARIO-CHINO-SIMPLIFICADO",
+      "status": "discovered",
+      "metadata_status": "verified_public_metadata",
+      "checklist_status": "not_verified",
+      "cover_status": "not_verified",
+      "collection_type_source_id": 3,
+      "cover_candidates": [],
+      "checklist_candidates": [],
+      "detail_status": "pending",
+      "last_checked": null,
+      "fingerprint": null,
+      "last_seen": "2026-12-26T13:03:15Z",
+      "first_seen": "2026-12-26T13:03:15Z"
+    }
+  ],
   "changed_candidates": [],
-  "pending_review": [],
+  "pending_review": [
+    {
+      "stable_id": "c6e076c35fe1bbc6e656bf9e",
+      "identity_key": "avengers doomsday kfc figuras 2026 otras",
+      "name": "Avengers Doomsday KFC figuras",
+      "year": "2026",
+      "publisher": "Otras",
+      "publisher_source_id": 100,
+      "source_name": "CromosRepes - buscador público y mapa de fichas",
+      "source_url": "https://cromosrepes.com/api/public/colecciones",
+      "detail_url": "https://cromosrepes.com/coleccion/cromos/AVENGERS-DOOMSDAY-KFC-FIGURAS",
+      "status": "discovered",
+      "metadata_status": "verified_public_metadata",
+      "checklist_status": "not_verified",
+      "cover_status": "not_verified",
+      "collection_type_source_id": 5,
+      "cover_candidates": [],
+      "checklist_candidates": [],
+      "detail_status": "pending",
+      "last_checked": null,
+      "fingerprint": null,
+      "discovery_priority": 1,
+      "last_seen": "2026-12-26T13:03:15Z",
+      "first_seen": "2026-12-26T13:03:15Z"
+    },
+    {
+      "stable_id": "f6bd0d67364aea41f0fa6b4a",
+      "identity_key": "pokemon tcg 30 aniversario chino simplificado 2026 otras",
+      "name": "Pokemon TCG 30 aniversario chino simplificado",
+      "year": "2026",
+      "publisher": "Otras",
+      "publisher_source_id": 100,
+      "source_name": "CromosRepes - buscador público y mapa de fichas",
+      "source_url": "https://cromosrepes.com/api/public/colecciones",
+      "detail_url": "https://cromosrepes.com/coleccion/cromos/POKEMON-TCG-30-ANIVERSARIO-CHINO-SIMPLIFICADO",
+      "status": "discovered",
+      "metadata_status": "verified_public_metadata",
+      "checklist_status": "not_verified",
+      "cover_status": "not_verified",
+      "collection_type_source_id": 3,
+      "cover_candidates": [],
+      "checklist_candidates": [],
+      "detail_status": "pending",
+      "last_checked": null,
+      "fingerprint": null,
+      "last_seen": "2026-12-26T13:03:15Z",
+      "first_seen": "2026-12-26T13:03:15Z"
+    }
+  ],
   "publishable": [],
   "errors": [
     {
       "source": "CromosRepes - buscador público y mapa de fichas",
-      "url": "https://cromosrepes.com/api/public/colecciones/todas/91/0",
+      "url": "https://cromosrepes.com/api/public/colecciones/todas/106/0",
       "error": "empty_public_collection_index"
     },
     {
