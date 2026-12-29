@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-29T07:07:21Z",
+  "checked_at": "2026-12-29T19:59:35Z",
   "schema_version": 5,
   "checked_sources": [
     {
       "name": "CromosRepes - buscador público y mapa de fichas",
       "type": "public_catalog_api",
       "status": "ok",
-      "collections_found": 938,
+      "collections_found": 729,
       "manufacturers_found": 125,
       "sitemap_entries": 8695,
       "details_pending": 12,
@@ -17,10 +17,6 @@
         }
       ],
       "errors": [
-        {
-          "url": "https://cromosrepes.com/api/public/colecciones/todas/55/0",
-          "error": "empty_public_collection_index"
-        },
         {
           "url": "https://cromosrepes.com/coleccion/cromos/FANTASTIC-BEASTS-THE-SECRETS-OF-DUMBLEDORE",
           "error": "http_error: HTTP 500  (https://cromosrepes.com/api/public/coleccion/FANTASTIC-BEASTS-THE-SECRETS-OF-DUMBLEDORE)"
@@ -104,14 +100,14 @@
   ],
   "new_candidates": [
     {
-      "stable_id": "fe5189bd38ecd7a5c20473f6",
-      "identity_key": "url:https://cromosrepes.com/coleccion/ficha/FAMILIAS-DE-LA-SABANA",
-      "name": "Familias de la Sabana",
+      "stable_id": "10da6b43e90f1cb1d61cf0a8",
+      "identity_key": "url:https://cromosrepes.com/coleccion/ficha/LIGA-2025-26-EDICIONES-ESTE-2-0",
+      "name": "Liga 2025-26 Ediciones Este 2.0",
       "year": "",
       "publisher": "Desconocida",
       "source_name": "Novedades de colecciones",
       "source_url": "https://cromosrepes.com/ranking/colecciones_nuevas",
-      "detail_url": "https://cromosrepes.com/coleccion/ficha/FAMILIAS-DE-LA-SABANA",
+      "detail_url": "https://cromosrepes.com/coleccion/ficha/LIGA-2025-26-EDICIONES-ESTE-2-0",
       "status": "discovered",
       "checklist_status": "not_verified",
       "cover_status": "not_verified",
@@ -122,21 +118,43 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-29T07:07:21Z",
-      "first_seen": "2026-12-29T07:07:21Z"
+      "last_seen": "2026-12-29T19:59:35Z",
+      "first_seen": "2026-12-29T19:59:35Z"
+    },
+    {
+      "stable_id": "669fb0984c58c26f8a6a17e5",
+      "identity_key": "url:https://cromosrepes.com/coleccion/ficha/LIGA-2026-27-EDICIONES-ESTE-2-0",
+      "name": "Liga 2026-27 Ediciones Este 2.0",
+      "year": "",
+      "publisher": "Desconocida",
+      "source_name": "Novedades de colecciones",
+      "source_url": "https://cromosrepes.com/ranking/colecciones_nuevas",
+      "detail_url": "https://cromosrepes.com/coleccion/ficha/LIGA-2026-27-EDICIONES-ESTE-2-0",
+      "status": "discovered",
+      "checklist_status": "not_verified",
+      "cover_status": "not_verified",
+      "metadata_status": "pending",
+      "discovery_priority": 1,
+      "cover_candidates": [],
+      "checklist_candidates": [],
+      "detail_status": "pending",
+      "last_checked": null,
+      "fingerprint": null,
+      "last_seen": "2026-12-29T19:59:35Z",
+      "first_seen": "2026-12-29T19:59:35Z"
     }
   ],
   "changed_candidates": [],
   "pending_review": [
     {
-      "stable_id": "fe5189bd38ecd7a5c20473f6",
-      "identity_key": "url:https://cromosrepes.com/coleccion/ficha/FAMILIAS-DE-LA-SABANA",
-      "name": "Familias de la Sabana",
+      "stable_id": "10da6b43e90f1cb1d61cf0a8",
+      "identity_key": "url:https://cromosrepes.com/coleccion/ficha/LIGA-2025-26-EDICIONES-ESTE-2-0",
+      "name": "Liga 2025-26 Ediciones Este 2.0",
       "year": "",
       "publisher": "Desconocida",
       "source_name": "Novedades de colecciones",
       "source_url": "https://cromosrepes.com/ranking/colecciones_nuevas",
-      "detail_url": "https://cromosrepes.com/coleccion/ficha/FAMILIAS-DE-LA-SABANA",
+      "detail_url": "https://cromosrepes.com/coleccion/ficha/LIGA-2025-26-EDICIONES-ESTE-2-0",
       "status": "discovered",
       "checklist_status": "not_verified",
       "cover_status": "not_verified",
@@ -147,17 +165,34 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-29T07:07:21Z",
-      "first_seen": "2026-12-29T07:07:21Z"
+      "last_seen": "2026-12-29T19:59:35Z",
+      "first_seen": "2026-12-29T19:59:35Z"
+    },
+    {
+      "stable_id": "669fb0984c58c26f8a6a17e5",
+      "identity_key": "url:https://cromosrepes.com/coleccion/ficha/LIGA-2026-27-EDICIONES-ESTE-2-0",
+      "name": "Liga 2026-27 Ediciones Este 2.0",
+      "year": "",
+      "publisher": "Desconocida",
+      "source_name": "Novedades de colecciones",
+      "source_url": "https://cromosrepes.com/ranking/colecciones_nuevas",
+      "detail_url": "https://cromosrepes.com/coleccion/ficha/LIGA-2026-27-EDICIONES-ESTE-2-0",
+      "status": "discovered",
+      "checklist_status": "not_verified",
+      "cover_status": "not_verified",
+      "metadata_status": "pending",
+      "discovery_priority": 1,
+      "cover_candidates": [],
+      "checklist_candidates": [],
+      "detail_status": "pending",
+      "last_checked": null,
+      "fingerprint": null,
+      "last_seen": "2026-12-29T19:59:35Z",
+      "first_seen": "2026-12-29T19:59:35Z"
     }
   ],
   "publishable": [],
   "errors": [
-    {
-      "source": "CromosRepes - buscador público y mapa de fichas",
-      "url": "https://cromosrepes.com/api/public/colecciones/todas/55/0",
-      "error": "empty_public_collection_index"
-    },
     {
       "source": "CromosRepes - buscador público y mapa de fichas",
       "url": "https://cromosrepes.com/coleccion/cromos/FANTASTIC-BEASTS-THE-SECRETS-OF-DUMBLEDORE",
