@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-31T06:21:57Z",
+  "checked_at": "2026-12-31T19:52:13Z",
   "schema_version": 5,
   "checked_sources": [
     {
       "name": "CromosRepes - buscador público y mapa de fichas",
       "type": "public_catalog_api",
       "status": "ok",
-      "collections_found": 810,
+      "collections_found": 737,
       "manufacturers_found": 125,
-      "sitemap_entries": 8693,
+      "sitemap_entries": 8694,
       "details_pending": 12,
       "capped_queries": [
         {
@@ -18,7 +18,11 @@
       ],
       "errors": [
         {
-          "url": "https://cromosrepes.com/api/public/colecciones/todas/106/0",
+          "url": "https://cromosrepes.com/api/public/colecciones/todas/126/0",
+          "error": "empty_public_collection_index"
+        },
+        {
+          "url": "https://cromosrepes.com/api/public/colecciones/todas/127/0",
           "error": "empty_public_collection_index"
         },
         {
@@ -104,38 +108,14 @@
   ],
   "new_candidates": [
     {
-      "stable_id": "db97825077a567d9a8698ecd",
-      "identity_key": "kpop demon hunters for the fans 2026 diramix",
-      "name": "KPop demon hunters For the fans",
-      "year": "2026",
-      "publisher": "Diramix",
-      "publisher_source_id": 111,
-      "source_name": "CromosRepes - buscador público y mapa de fichas",
-      "source_url": "https://cromosrepes.com/api/public/colecciones",
-      "detail_url": "https://cromosrepes.com/coleccion/cromos/KPOP-DEMON-HUNTERS-FOR-THE-FANS",
-      "status": "discovered",
-      "metadata_status": "verified_public_metadata",
-      "checklist_status": "not_verified",
-      "cover_status": "not_verified",
-      "collection_type_source_id": 1,
-      "cover_candidates": [],
-      "checklist_candidates": [],
-      "detail_status": "pending",
-      "last_checked": null,
-      "fingerprint": null,
-      "discovery_priority": 1,
-      "last_seen": "2026-12-31T06:21:57Z",
-      "first_seen": "2026-12-31T06:21:57Z"
-    },
-    {
-      "stable_id": "0d6768d9d84031eccd2985dd",
-      "identity_key": "url:https://cromosrepes.com/coleccion/ficha/AVENGERS-DOOMSDAY-KFC-FIGURAS",
-      "name": "Avengers Doomsday KFC figuras",
+      "stable_id": "7fdff745c2953c60adad917a",
+      "identity_key": "url:https://cromosrepes.com/coleccion/ficha/BABY-PELONES-DIA-23-24-25-26",
+      "name": "Baby pelones Dia 23,24,25,26",
       "year": "",
       "publisher": "Desconocida",
       "source_name": "Novedades de colecciones",
       "source_url": "https://cromosrepes.com/ranking/colecciones_nuevas",
-      "detail_url": "https://cromosrepes.com/coleccion/ficha/AVENGERS-DOOMSDAY-KFC-FIGURAS",
+      "detail_url": "https://cromosrepes.com/coleccion/ficha/BABY-PELONES-DIA-23-24-25-26",
       "status": "discovered",
       "checklist_status": "not_verified",
       "cover_status": "not_verified",
@@ -146,45 +126,43 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-31T06:21:57Z",
-      "first_seen": "2026-12-31T06:21:57Z"
+      "last_seen": "2026-12-31T19:52:13Z",
+      "first_seen": "2026-12-31T19:52:13Z"
+    },
+    {
+      "stable_id": "d5b31aec65a395962cab5373",
+      "identity_key": "url:https://cromosrepes.com/coleccion/ficha/KPOP-DEMON-HUNTERS-FOR-THE-FANS",
+      "name": "KPop demon hunters For the fans",
+      "year": "",
+      "publisher": "Desconocida",
+      "source_name": "Novedades de colecciones",
+      "source_url": "https://cromosrepes.com/ranking/colecciones_nuevas",
+      "detail_url": "https://cromosrepes.com/coleccion/ficha/KPOP-DEMON-HUNTERS-FOR-THE-FANS",
+      "status": "discovered",
+      "checklist_status": "not_verified",
+      "cover_status": "not_verified",
+      "metadata_status": "pending",
+      "discovery_priority": 1,
+      "cover_candidates": [],
+      "checklist_candidates": [],
+      "detail_status": "pending",
+      "last_checked": null,
+      "fingerprint": null,
+      "last_seen": "2026-12-31T19:52:13Z",
+      "first_seen": "2026-12-31T19:52:13Z"
     }
   ],
   "changed_candidates": [],
   "pending_review": [
     {
-      "stable_id": "db97825077a567d9a8698ecd",
-      "identity_key": "kpop demon hunters for the fans 2026 diramix",
-      "name": "KPop demon hunters For the fans",
-      "year": "2026",
-      "publisher": "Diramix",
-      "publisher_source_id": 111,
-      "source_name": "CromosRepes - buscador público y mapa de fichas",
-      "source_url": "https://cromosrepes.com/api/public/colecciones",
-      "detail_url": "https://cromosrepes.com/coleccion/cromos/KPOP-DEMON-HUNTERS-FOR-THE-FANS",
-      "status": "discovered",
-      "metadata_status": "verified_public_metadata",
-      "checklist_status": "not_verified",
-      "cover_status": "not_verified",
-      "collection_type_source_id": 1,
-      "cover_candidates": [],
-      "checklist_candidates": [],
-      "detail_status": "pending",
-      "last_checked": null,
-      "fingerprint": null,
-      "discovery_priority": 1,
-      "last_seen": "2026-12-31T06:21:57Z",
-      "first_seen": "2026-12-31T06:21:57Z"
-    },
-    {
-      "stable_id": "0d6768d9d84031eccd2985dd",
-      "identity_key": "url:https://cromosrepes.com/coleccion/ficha/AVENGERS-DOOMSDAY-KFC-FIGURAS",
-      "name": "Avengers Doomsday KFC figuras",
+      "stable_id": "7fdff745c2953c60adad917a",
+      "identity_key": "url:https://cromosrepes.com/coleccion/ficha/BABY-PELONES-DIA-23-24-25-26",
+      "name": "Baby pelones Dia 23,24,25,26",
       "year": "",
       "publisher": "Desconocida",
       "source_name": "Novedades de colecciones",
       "source_url": "https://cromosrepes.com/ranking/colecciones_nuevas",
-      "detail_url": "https://cromosrepes.com/coleccion/ficha/AVENGERS-DOOMSDAY-KFC-FIGURAS",
+      "detail_url": "https://cromosrepes.com/coleccion/ficha/BABY-PELONES-DIA-23-24-25-26",
       "status": "discovered",
       "checklist_status": "not_verified",
       "cover_status": "not_verified",
@@ -195,15 +173,42 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-31T06:21:57Z",
-      "first_seen": "2026-12-31T06:21:57Z"
+      "last_seen": "2026-12-31T19:52:13Z",
+      "first_seen": "2026-12-31T19:52:13Z"
+    },
+    {
+      "stable_id": "d5b31aec65a395962cab5373",
+      "identity_key": "url:https://cromosrepes.com/coleccion/ficha/KPOP-DEMON-HUNTERS-FOR-THE-FANS",
+      "name": "KPop demon hunters For the fans",
+      "year": "",
+      "publisher": "Desconocida",
+      "source_name": "Novedades de colecciones",
+      "source_url": "https://cromosrepes.com/ranking/colecciones_nuevas",
+      "detail_url": "https://cromosrepes.com/coleccion/ficha/KPOP-DEMON-HUNTERS-FOR-THE-FANS",
+      "status": "discovered",
+      "checklist_status": "not_verified",
+      "cover_status": "not_verified",
+      "metadata_status": "pending",
+      "discovery_priority": 1,
+      "cover_candidates": [],
+      "checklist_candidates": [],
+      "detail_status": "pending",
+      "last_checked": null,
+      "fingerprint": null,
+      "last_seen": "2026-12-31T19:52:13Z",
+      "first_seen": "2026-12-31T19:52:13Z"
     }
   ],
   "publishable": [],
   "errors": [
     {
       "source": "CromosRepes - buscador público y mapa de fichas",
-      "url": "https://cromosrepes.com/api/public/colecciones/todas/106/0",
+      "url": "https://cromosrepes.com/api/public/colecciones/todas/126/0",
+      "error": "empty_public_collection_index"
+    },
+    {
+      "source": "CromosRepes - buscador público y mapa de fichas",
+      "url": "https://cromosrepes.com/api/public/colecciones/todas/127/0",
       "error": "empty_public_collection_index"
     },
     {
