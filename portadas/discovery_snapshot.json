@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-02T06:12:41Z",
+  "updated_at": "2027-01-02T13:44:32Z",
   "collections": [
     {
       "stable_id": "7f9b71826674b310808bdbb9",
@@ -507,30 +507,6 @@
       "fingerprint": null,
       "last_seen": "2027-01-01T06:55:22Z",
       "first_seen": "2026-10-17T18:38:55Z"
-    },
-    {
-      "stable_id": "31683eea1c9a420c52bc1611",
-      "identity_key": "1994 upper deck world cup contenders 1994 upper deck",
-      "name": "1994 Upper Deck World Cup Contenders",
-      "year": "1994",
-      "publisher": "Upper Deck",
-      "publisher_source_id": 29,
-      "source_name": "CromosRepes - buscador público y mapa de fichas",
-      "source_url": "https://cromosrepes.com/api/public/colecciones",
-      "detail_url": "https://cromosrepes.com/coleccion/cromos/1994-UPPER-DECK-WORLD-CUP-CONTENDERS",
-      "status": "discovered",
-      "metadata_status": "verified_public_metadata",
-      "checklist_status": "not_verified",
-      "cover_status": "not_verified",
-      "collection_type_source_id": 3,
-      "cover_candidates": [],
-      "checklist_candidates": [],
-      "detail_status": "pending",
-      "last_checked": null,
-      "fingerprint": null,
-      "discovery_priority": 1,
-      "last_seen": "2027-01-02T06:12:41Z",
-      "first_seen": "2027-01-02T06:12:41Z"
     },
     {
       "stable_id": "85820435146bf1895dff0ae3",
@@ -1334,7 +1310,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-11-20T20:20:45Z"
     },
     {
@@ -3036,7 +3012,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -3473,7 +3449,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -3611,7 +3587,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -3634,7 +3610,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -3657,7 +3633,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -3680,7 +3656,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -3701,7 +3677,7 @@
       "last_checked": null,
       "fingerprint": null,
       "stable_id": "6009b8c9cdba3890b9329ee9",
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T05:17:02Z"
     },
     {
@@ -3747,7 +3723,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -4943,7 +4919,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -4966,7 +4942,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -5127,7 +5103,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -6438,7 +6414,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -7220,7 +7196,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -7358,7 +7334,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -7841,7 +7817,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -7864,7 +7840,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -7887,7 +7863,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -8324,7 +8300,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -8347,7 +8323,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -9175,7 +9151,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -9451,7 +9427,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -11176,7 +11152,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -11291,7 +11267,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -12350,7 +12326,7 @@
       "last_checked": null,
       "fingerprint": null,
       "discovery_priority": 1,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-12-19T21:19:54Z"
     },
     {
@@ -12465,7 +12441,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -13707,7 +13683,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -13983,7 +13959,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -14098,7 +14074,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -14167,7 +14143,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -14259,7 +14235,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -14282,7 +14258,8 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "discovery_priority": 1,
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2027-01-01T19:53:45Z"
     },
     {
@@ -15340,7 +15317,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -15455,7 +15432,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -15547,7 +15524,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -15731,7 +15708,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -15777,7 +15754,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -16053,7 +16030,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -16421,7 +16398,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -18859,7 +18836,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -18905,7 +18882,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -21090,7 +21067,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-11-12T00:46:37Z"
     },
     {
@@ -23781,7 +23758,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -23804,7 +23781,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -23827,7 +23804,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -23850,7 +23827,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -23873,7 +23850,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -23896,7 +23873,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -23919,7 +23896,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -23988,7 +23965,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -24011,7 +23988,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -24356,7 +24333,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -24977,7 +24954,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -25230,7 +25207,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -26495,7 +26472,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -26863,7 +26840,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -27668,7 +27645,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -27737,7 +27714,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -28404,7 +28381,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -28496,7 +28473,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -29646,7 +29623,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -32153,7 +32130,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -32314,7 +32291,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-11-13T19:44:55Z"
     },
     {
@@ -32429,7 +32406,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-11-23T23:56:00Z"
     },
     {
@@ -33165,7 +33142,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -33740,7 +33717,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -34315,7 +34292,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -34338,7 +34315,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -35028,7 +35005,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -35787,7 +35764,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -36523,7 +36500,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -36799,7 +36776,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -36983,7 +36960,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -37190,7 +37167,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -37213,7 +37190,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -37351,7 +37328,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -37489,7 +37466,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -37512,7 +37489,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -37535,7 +37512,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -37604,7 +37581,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -37627,7 +37604,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -37765,7 +37742,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -37811,7 +37788,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -37880,7 +37857,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -39030,7 +39007,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -39444,7 +39421,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -39582,7 +39559,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -40088,7 +40065,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -40364,7 +40341,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -40548,7 +40525,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -40732,7 +40709,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -40962,7 +40939,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -42411,7 +42388,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -42434,7 +42411,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -42457,7 +42434,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -42480,7 +42457,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -42641,7 +42618,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -42664,7 +42641,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -42687,7 +42664,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -42710,7 +42687,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -42733,7 +42710,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -42756,7 +42733,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -42779,7 +42756,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -42802,7 +42779,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -42825,7 +42802,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -42894,7 +42871,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -43009,7 +42986,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-16T07:04:14Z"
     },
     {
@@ -43262,7 +43239,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -43331,7 +43308,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -43354,7 +43331,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -43791,7 +43768,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -44067,7 +44044,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -44159,7 +44136,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -44182,7 +44159,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -44205,7 +44182,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -44228,7 +44205,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -44251,7 +44228,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -44274,7 +44251,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -44297,7 +44274,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -44320,7 +44297,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -44642,7 +44619,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -44711,7 +44688,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -44734,7 +44711,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -44895,7 +44872,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -44918,7 +44895,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -45194,7 +45171,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -45355,7 +45332,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -45378,7 +45355,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -45631,7 +45608,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -46229,7 +46206,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -46275,7 +46252,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -46367,7 +46344,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -46942,7 +46919,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -47034,7 +47011,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -47057,7 +47034,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -47080,7 +47057,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -47103,7 +47080,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -47126,7 +47103,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -47149,7 +47126,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T06:51:34Z"
     },
     {
@@ -47747,7 +47724,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -47770,7 +47747,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -47793,7 +47770,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -48115,7 +48092,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -54946,7 +54923,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -54969,7 +54946,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -55774,7 +55751,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -56073,7 +56050,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -56188,7 +56165,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -56211,7 +56188,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -56234,7 +56211,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -56257,7 +56234,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -56464,7 +56441,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -59638,7 +59615,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -59983,7 +59960,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -60006,7 +59983,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -60098,7 +60075,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -60144,7 +60121,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -60167,7 +60144,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -60696,7 +60673,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -60880,7 +60857,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -60995,7 +60972,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -61133,7 +61110,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -61777,7 +61754,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -61961,7 +61938,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -62030,7 +62007,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -62099,7 +62076,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -62145,7 +62122,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -62168,7 +62145,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -62191,7 +62168,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -63387,7 +63364,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -63410,7 +63387,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -63433,7 +63410,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -63709,7 +63686,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -63732,7 +63709,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -63755,7 +63732,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -63778,7 +63755,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -65135,7 +65112,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -65158,7 +65135,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -65181,7 +65158,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -65204,7 +65181,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -65227,7 +65204,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -67251,7 +67228,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-12-08T02:02:18Z"
     },
     {
@@ -67757,7 +67734,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -67964,7 +67941,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-19T00:58:06Z"
     },
     {
@@ -68125,7 +68102,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -68217,7 +68194,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -68516,7 +68493,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -69068,7 +69045,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -69091,7 +69068,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -69620,7 +69597,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -69689,7 +69666,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -70333,7 +70310,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -71391,7 +71368,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -72794,7 +72771,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -73852,7 +73829,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -73898,7 +73875,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -73921,7 +73898,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -73944,7 +73921,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -73967,7 +73944,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -73990,7 +73967,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -74703,7 +74680,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -76842,7 +76819,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-29T01:08:34Z"
     },
     {
@@ -76911,7 +76888,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -77072,7 +77049,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -77394,7 +77371,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -77509,7 +77486,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -78268,7 +78245,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -78360,7 +78337,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -78429,7 +78406,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -80614,7 +80591,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -80637,7 +80614,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -80660,7 +80637,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -81005,7 +80982,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -81074,7 +81051,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -81098,7 +81075,7 @@
       "last_checked": null,
       "fingerprint": null,
       "discovery_priority": 1,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-12-22T23:07:45Z"
     },
     {
@@ -81144,7 +81121,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -81213,7 +81190,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -81236,7 +81213,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -81282,7 +81259,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -81305,7 +81282,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -81351,7 +81328,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -81420,7 +81397,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -81489,7 +81466,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -81512,7 +81489,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -81581,7 +81558,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -81627,7 +81604,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -81650,7 +81627,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -81674,7 +81651,7 @@
       "last_checked": null,
       "fingerprint": null,
       "discovery_priority": 1,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-12-21T15:19:56Z"
     },
     {
@@ -81858,7 +81835,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -81881,7 +81858,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -81904,7 +81881,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -83123,7 +83100,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-11-23T23:56:00Z"
     },
     {
@@ -83192,7 +83169,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-11-23T23:56:00Z"
     },
     {
@@ -83215,7 +83192,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-11-23T23:56:00Z"
     },
     {
@@ -83675,7 +83652,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -84319,7 +84296,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -84342,7 +84319,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -84388,7 +84365,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -84411,7 +84388,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -84434,7 +84411,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -84572,7 +84549,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -85377,7 +85354,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -85400,7 +85377,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -85814,7 +85791,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -86343,7 +86320,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -92024,7 +92001,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -92070,7 +92047,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -92208,7 +92185,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -95888,7 +95865,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-12-08T18:26:38Z"
     },
     {
@@ -96693,7 +96670,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-19T12:56:59Z"
     },
     {
@@ -98050,7 +98027,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-26T14:56:58Z"
     },
     {
@@ -98188,7 +98165,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -98234,7 +98211,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -98280,7 +98257,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -100557,7 +100534,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -100879,7 +100856,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -100994,7 +100971,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -101017,7 +100994,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -101753,7 +101730,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -101776,7 +101753,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -101937,7 +101914,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -101960,7 +101937,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -102236,7 +102213,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -102673,7 +102650,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -102696,7 +102673,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-12-05T20:32:18Z"
     },
     {
@@ -102719,7 +102696,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-12-03T07:20:35Z"
     },
     {
@@ -102785,7 +102762,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -104579,7 +104556,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -105131,7 +105108,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -105660,7 +105637,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -105959,7 +105936,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -106810,7 +106787,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -109478,7 +109455,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -109800,7 +109777,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -109846,7 +109823,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -109869,7 +109846,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -109938,7 +109915,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -110030,7 +110007,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -110053,7 +110030,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -110076,7 +110053,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -110122,7 +110099,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -110168,7 +110145,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -110191,7 +110168,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -110237,7 +110214,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -110260,7 +110237,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -110283,7 +110260,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -110352,7 +110329,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -110421,7 +110398,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -110444,7 +110421,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -110536,7 +110513,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -110559,7 +110536,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -110651,7 +110628,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -110674,7 +110651,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -110743,7 +110720,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -110766,7 +110743,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -110835,7 +110812,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -110858,7 +110835,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -110904,7 +110881,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -110927,7 +110904,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -110996,7 +110973,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -111019,7 +110996,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -111065,7 +111042,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -111088,7 +111065,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -111134,7 +111111,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -111157,7 +111134,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -111249,7 +111226,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -111272,7 +111249,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -111318,7 +111295,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -111387,7 +111364,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -111433,7 +111410,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -111456,7 +111433,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -111502,7 +111479,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -111548,7 +111525,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -111571,7 +111548,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -111640,7 +111617,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -111755,7 +111732,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -111801,7 +111778,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -111847,7 +111824,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -111939,7 +111916,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -112054,7 +112031,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -112077,7 +112054,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -112169,7 +112146,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -112215,7 +112192,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -112261,7 +112238,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -112284,7 +112261,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -112330,7 +112307,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -112353,7 +112330,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -112422,7 +112399,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -112468,7 +112445,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -112491,7 +112468,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -112514,7 +112491,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -112560,7 +112537,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -112606,7 +112583,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -112652,7 +112629,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -112675,7 +112652,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -112744,7 +112721,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -112790,7 +112767,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -112813,7 +112790,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -112836,7 +112813,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -112928,7 +112905,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -112974,7 +112951,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -112997,7 +112974,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -113020,7 +112997,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -113089,7 +113066,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -113158,7 +113135,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -113181,7 +113158,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -113204,7 +113181,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -113273,7 +113250,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -113296,7 +113273,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -113342,7 +113319,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -113365,7 +113342,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -113388,7 +113365,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -113457,7 +113434,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -113480,7 +113457,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -113526,7 +113503,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -113549,7 +113526,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -113572,7 +113549,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -113595,7 +113572,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -113641,7 +113618,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -113664,7 +113641,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -113687,7 +113664,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -113710,7 +113687,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -113756,7 +113733,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -113779,7 +113756,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -113802,7 +113779,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -113825,7 +113802,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -113871,7 +113848,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -113894,7 +113871,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -113917,7 +113894,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -113940,7 +113917,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -113986,7 +113963,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -114009,7 +113986,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -114032,7 +114009,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -114055,7 +114032,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -114078,7 +114055,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -114124,7 +114101,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -114147,7 +114124,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -114170,7 +114147,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -114193,7 +114170,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -114216,7 +114193,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -114239,7 +114216,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -114262,7 +114239,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -114285,7 +114262,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -114308,7 +114285,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -114331,7 +114308,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -114354,7 +114331,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -114377,7 +114354,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -114400,7 +114377,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -114423,7 +114400,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -114446,7 +114423,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -114469,7 +114446,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -114492,7 +114469,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -114561,7 +114538,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -114584,7 +114561,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -114607,7 +114584,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -114953,7 +114930,7 @@
       "last_checked": null,
       "fingerprint": null,
       "discovery_priority": 1,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-12-22T14:01:33Z"
     },
     {
@@ -114976,7 +114953,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -114999,7 +114976,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -115022,7 +114999,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -115068,7 +115045,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -115138,7 +115115,7 @@
       "last_checked": null,
       "fingerprint": null,
       "discovery_priority": 1,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-12-21T15:19:56Z"
     },
     {
@@ -115207,7 +115184,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -115230,7 +115207,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -115621,7 +115598,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-29T01:08:34Z"
     },
     {
@@ -116334,7 +116311,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -116380,7 +116357,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -117691,7 +117668,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -119485,7 +119462,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -119669,7 +119646,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -122613,7 +122590,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -122935,7 +122912,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -123119,7 +123096,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -123142,7 +123119,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -123165,7 +123142,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -123280,7 +123257,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -123740,7 +123717,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -123924,7 +123901,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -124085,7 +124062,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -124338,7 +124315,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -125557,7 +125534,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -125603,7 +125580,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -125672,7 +125649,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -125833,7 +125810,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -125971,7 +125948,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -126109,7 +126086,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -126132,7 +126109,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -126155,7 +126132,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -126178,7 +126155,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -126454,7 +126431,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -126477,7 +126454,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -129191,7 +129168,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -129674,7 +129651,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -129812,7 +129789,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -129835,7 +129812,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -130778,7 +130755,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -131008,7 +130985,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -131146,7 +131123,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -131215,7 +131192,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -131238,7 +131215,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -131422,7 +131399,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -132227,7 +132204,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -132710,7 +132687,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -133446,7 +133423,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -133492,7 +133469,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -133538,7 +133515,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -133653,7 +133630,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -133676,7 +133653,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -133699,7 +133676,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -133837,7 +133814,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -133860,7 +133837,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -133883,7 +133860,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -133929,7 +133906,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -133952,7 +133929,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -134090,7 +134067,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -134113,7 +134090,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -134320,7 +134297,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -134343,7 +134320,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -134435,7 +134412,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -135447,7 +135424,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -136252,7 +136229,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -136275,7 +136252,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -136413,7 +136390,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -138276,7 +138253,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-11-07T06:00:46Z"
     },
     {
@@ -138299,8 +138276,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "discovery_priority": 1,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-12-13T04:28:22Z"
     },
     {
@@ -138507,7 +138483,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -138829,7 +138805,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -138990,7 +138966,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -139174,7 +139150,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -139266,7 +139242,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -140163,7 +140139,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -140255,7 +140231,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -140899,7 +140875,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -141451,7 +141427,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -142072,7 +142048,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -142095,7 +142071,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-27T12:58:03Z"
     },
     {
@@ -142532,7 +142508,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -142739,7 +142715,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -142808,7 +142784,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -143061,7 +143037,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -143797,7 +143773,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -144395,7 +144371,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -144579,7 +144555,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -144602,7 +144578,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -144763,7 +144739,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-12-07T08:10:57Z"
     },
     {
@@ -145315,7 +145291,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -145476,7 +145452,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -145545,7 +145521,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -148788,7 +148764,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -151479,7 +151455,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -151525,7 +151501,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -152284,7 +152260,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -153434,7 +153410,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -156769,7 +156745,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-11-25T21:44:12Z"
     },
     {
@@ -156815,7 +156791,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -156838,7 +156814,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-11-06T19:27:37Z"
     },
     {
@@ -156861,7 +156837,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -156884,7 +156860,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -159299,7 +159275,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -160288,7 +160264,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -160909,7 +160885,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -162059,7 +162035,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -164083,7 +164059,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -166015,7 +165991,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -167050,7 +167026,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-11-18T20:33:19Z"
     },
     {
@@ -167901,7 +167877,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -169465,7 +169441,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -170615,7 +170591,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -171765,7 +171741,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -171926,7 +171902,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -171949,7 +171925,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -172225,7 +172201,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -172340,7 +172316,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -173030,7 +173006,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -173421,7 +173397,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -173720,7 +173696,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -174134,7 +174110,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -174226,7 +174202,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -174571,7 +174547,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -174594,7 +174570,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -174617,7 +174593,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -174686,7 +174662,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -174709,7 +174685,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -175606,7 +175582,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -176227,7 +176203,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -176250,7 +176226,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -176894,7 +176870,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -177653,7 +177629,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -177722,7 +177698,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -177768,7 +177744,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -177883,7 +177859,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -177906,7 +177882,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -177952,7 +177928,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -177975,7 +177951,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -177998,7 +177974,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -178021,7 +177997,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -179102,7 +179078,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -179194,7 +179170,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -179700,7 +179676,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -179838,7 +179814,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -179884,7 +179860,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -179907,7 +179883,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -180207,7 +180183,7 @@
       "last_checked": null,
       "fingerprint": null,
       "discovery_priority": 1,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-12-15T13:58:57Z"
     },
     {
@@ -180368,7 +180344,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -181472,7 +181448,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -182783,7 +182759,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -182898,7 +182874,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -182990,7 +182966,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -184094,7 +184070,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -184117,7 +184093,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -185083,7 +185059,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-12-09T11:23:15Z"
     },
     {
@@ -185589,7 +185565,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -185980,7 +185956,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -186440,7 +186416,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -186993,7 +186969,7 @@
       "last_checked": null,
       "fingerprint": null,
       "discovery_priority": 1,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-12-24T13:54:10Z"
     },
     {
@@ -187316,7 +187292,7 @@
       "last_checked": null,
       "fingerprint": null,
       "discovery_priority": 1,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-12-13T04:28:22Z"
     },
     {
@@ -187339,7 +187315,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -188259,7 +188235,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -188282,7 +188258,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -188305,7 +188281,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -188328,7 +188304,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -188351,7 +188327,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -188374,7 +188350,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -188673,7 +188649,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -188972,7 +188948,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -189225,7 +189201,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -189248,7 +189224,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -189271,7 +189247,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -189294,7 +189270,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -189317,7 +189293,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -189455,7 +189431,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -189823,7 +189799,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -190559,7 +190535,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -191755,7 +191731,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -191778,7 +191754,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -191801,7 +191777,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -191824,7 +191800,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -191847,7 +191823,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -191870,7 +191846,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -191985,7 +191961,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -192008,7 +191984,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -192123,7 +192099,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -192974,7 +192950,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -192996,8 +192972,30 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2027-01-01T19:53:45Z"
+    },
+    {
+      "stable_id": "c42198ebbc413448a428ea97",
+      "identity_key": "url:https://cromosrepes.com/coleccion/ficha/1994-UPPER-DECK-WORLD-CUP-CONTENDERS",
+      "name": "1994 Upper Deck World Cup Contenders",
+      "year": "",
+      "publisher": "Desconocida",
+      "source_name": "Novedades de colecciones",
+      "source_url": "https://cromosrepes.com/ranking/colecciones_nuevas",
+      "detail_url": "https://cromosrepes.com/coleccion/ficha/1994-UPPER-DECK-WORLD-CUP-CONTENDERS",
+      "status": "discovered",
+      "checklist_status": "not_verified",
+      "cover_status": "not_verified",
+      "metadata_status": "pending",
+      "discovery_priority": 1,
+      "cover_candidates": [],
+      "checklist_candidates": [],
+      "detail_status": "pending",
+      "last_checked": null,
+      "fingerprint": null,
+      "last_seen": "2027-01-02T13:44:32Z",
+      "first_seen": "2027-01-02T13:44:32Z"
     },
     {
       "stable_id": "0d6768d9d84031eccd2985dd",
@@ -193018,7 +193016,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-12-31T06:21:57Z"
     },
     {
@@ -193040,7 +193038,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-12-31T19:52:13Z"
     },
     {
@@ -193128,7 +193126,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-12-30T19:32:56Z"
     },
     {
@@ -193238,7 +193236,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-12-31T19:52:13Z"
     },
     {
@@ -193348,7 +193346,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-12-16T21:06:28Z"
     },
     {
@@ -193568,7 +193566,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2027-01-02T06:12:41Z"
     },
     {
@@ -193678,7 +193676,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-12-23T22:57:56Z"
     },
     {
@@ -193700,7 +193698,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-12-17T05:54:25Z"
     },
     {
@@ -194200,7 +194198,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -194246,7 +194244,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -194315,7 +194313,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -197604,7 +197602,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-29T19:03:10Z"
     },
     {
@@ -197627,7 +197625,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-11-04T13:18:05Z"
     },
     {
@@ -198087,7 +198085,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-17T18:38:55Z"
     },
     {
@@ -198478,7 +198476,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-11-29T20:33:31Z"
     },
     {
@@ -198777,7 +198775,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-08T00:47:37Z"
     },
     {
@@ -199743,7 +199741,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T06:31:43Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -200365,7 +200363,7 @@
       "last_checked": null,
       "fingerprint": null,
       "discovery_priority": 1,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-12-30T06:25:57Z"
     },
     {
@@ -200986,7 +200984,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -201032,7 +201030,7 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2026-12-28T22:29:38Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-10-18T10:13:33Z"
     },
     {
@@ -201722,13 +201720,13 @@
       "detail_status": "pending",
       "last_checked": null,
       "fingerprint": null,
-      "last_seen": "2027-01-02T06:12:41Z",
+      "last_seen": "2027-01-02T13:44:32Z",
       "first_seen": "2026-12-06T20:33:07Z"
     }
   ],
   "source_state": {
     "https://cromosrepes.com/api/public/colecciones": {
-      "publisher_cursor": 35,
+      "publisher_cursor": 47,
       "url_backlog": [
         "https://cromosrepes.com/coleccion/cromos/FANTASTIC-BEASTS-THE-SECRETS-OF-DUMBLEDORE",
         "https://cromosrepes.com/coleccion/cromos/LA-RUTA-VIVIENTE",
